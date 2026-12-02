@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Bnh Bng Lan Hura 25g mai5.000</name>
+   <tag></tag>
+   <elementGuidId>e083a960-591f-4bb1-9a6d-3cd05c92397e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.snack-search-item</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' snack-search-item ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Bánh Bông Lan Hura 25g Bánh Bông Lan Hura 25g Ô mai 5.000 đ&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>605199a0-3ea6-4415-8ec5-0001cbdcba9e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>snack-search-item</value>
+      <webElementGuid>bf687805-9f75-4bf1-bbf3-fd8cf74a92a6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/SanPham/ChiTiet/13</value>
+      <webElementGuid>3b0149cd-5bf7-4486-a50f-e5224d71399d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Bánh Bông Lan Hura 25gÔ mai5.000 đ</value>
+      <webElementGuid>962ecbf3-33c9-4696-b7dd-9551c28a94c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-bc6ca29b1893bf7c2465ff672e86f893</value>
+      <webElementGuid>7d72418c-d9d2-49c8-8d5e-28f3f7588cb7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' snack-search-item ')]</value>
+      <webElementGuid>91582350-9a3f-44c0-b969-f12a3b9c0593</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' snack-search-item ')]</value>
+      <webElementGuid>c29a73e7-9895-4d9c-b679-5f25a2135c41</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/SanPham/ChiTiet/13' and (text() = 'Bánh Bông Lan Hura 25gÔ mai5.000 đ' or . = 'Bánh Bông Lan Hura 25gÔ mai5.000 đ')]</value>
+      <webElementGuid>762dbbc9-60cd-4d16-98f0-9787f5d28327</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

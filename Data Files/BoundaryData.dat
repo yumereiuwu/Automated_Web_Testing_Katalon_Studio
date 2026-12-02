@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description>Dữ liệu biên độ dài cho Đặt hàng</description>
+   <name>BoundaryData</name>
+   <tag></tag>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator>,</csvSeperator>
+   <dataFileGUID>721e94fc-9db2-488f-a1ff-17c4abaf2364</dataFileGUID>
+   <dataSourcePath>Data Files/BoundaryData.csv</dataSourcePath>
+   <driver>CSV</driver>
+   <isInternalPath>true</isInternalPath>
+</DataFileEntity>

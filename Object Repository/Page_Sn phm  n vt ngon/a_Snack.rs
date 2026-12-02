@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Snack</name>
+   <tag></tag>
+   <elementGuidId>665c3c13-fd74-4b2c-97a3-3e74839570b7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.shop-categories [href=&quot;\/SanPham\?dm\=Snack&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' shop-categories ')]//*[@href = '/SanPham?dm=Snack']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Snack&quot;s]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>a1e1141a-021d-4984-a32a-f885e4363449</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/SanPham?dm=Snack</value>
+      <webElementGuid>4d6d7258-2f25-410f-83cb-d7d2d0d145d0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Snack</value>
+      <webElementGuid>53a8a727-9557-458f-84e0-3b356fb998f1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-6f82c7b6812a7a5730d5a45c284fcde2</value>
+      <webElementGuid>06addda3-3cd1-4f12-9d0e-86993a00bed6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' shop-categories ')]//*[@href = '/SanPham?dm=Snack']</value>
+      <webElementGuid>4fd6660d-592c-4638-a417-e521fd6571fe</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' shop-categories ')]//*[@href = '/SanPham?dm=Snack']</value>
+      <webElementGuid>3c440175-a454-4eb6-bbb3-f3fc4015b1f6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/SanPham?dm=Snack' and (text() = 'Snack' or . = 'Snack')]</value>
+      <webElementGuid>fce83936-6728-4e27-be86-563d712c55df</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_DH_05_PHI_SHIP_HCM_20K</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Hoang Nguyen Huy</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Hoang Nguyen Huy</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>40aec78f-03ce-41ca-9302-9450e4fe1fcc</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>40aec78f-03ce-41ca-9302-9450e4fe1fcc</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8de17d88-da3c-4f1a-acbe-52f4bbd38c8d</testCaseGuid>
+</TestCaseEntity>

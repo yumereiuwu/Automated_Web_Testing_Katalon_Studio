@@ -1,0 +1,1539 @@
+﻿=== TC_GH_01_THEM_SP
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/SanPham/ChiTiet/27')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+WebUI.verifyTextPresent('Bánh cosy', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.click(findTestObject('Page_Bnh cosy  n vt ngon/button_Thm vo gi'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Bánh cosy', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('40.000', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextNotPresent('Giỏ hàng đang trống', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+
+WebUI.closeBrowser()
+=== TC_GH_02_SP_GIAM_GIA
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/')
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_SN PHM'))
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_Tt c sn phm'))
+
+WebUI.click(findTestObject('Page_Sn phm  n vt ngon/img_Bnh danisa 908g'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+// Trang chi tiết: đúng sản phẩm
+WebUI.verifyTextPresent('Bánh danisa', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.click(findTestObject('Page_Bnh danisa 908g  n vt ngon/button_btnThemGio'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+// Đã chuyển sang giỏ hàng
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Bánh danisa', false, FailureHandling.STOP_ON_FAILURE)
+
+// Giá sau giảm 10% (300.000 -> 270.000)
+WebUI.verifyTextPresent('270.000', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextNotPresent('Giỏ hàng đang trống', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+
+WebUI.closeBrowser()
+=== TC_GH_03_DOI_SO_LUONG
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/')
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_SN PHM'))
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_Tt c sn phm'))
+
+WebUI.click(findTestObject('Page_Sn phm  n vt ngon/img_Bnh danisa 908g'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+// Thêm vào giỏ với số lượng mặc định (1)
+WebUI.click(findTestObject('Page_Bnh danisa 908g  n vt ngon/button_btnThemGio'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+// Đã ở giỏ hàng, giá sau giảm 270.000
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Bánh danisa', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('270.000', false, FailureHandling.STOP_ON_FAILURE)
+
+// Đổi số lượng thành 2 rồi bấm Cập nhật
+WebUI.setText(findTestObject('Page_Gi hng  n vt ngon/input_soLuong'), '2')
+
+WebUI.click(findTestObject('Page_Gi hng  n vt ngon/button_Cp nht'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+// Vẫn ở giỏ hàng, số lượng là 2, thành tiền = 2 x 270.000
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyElementAttributeValue(findTestObject('Page_Gi hng  n vt ngon/input_soLuong'), 'value', '2', 5, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('540.000', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextNotPresent('Giỏ hàng đang trống', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+
+WebUI.closeBrowser()
+=== TC_GH_04_SO_LUONG_BANG_0
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/GioHang/Them?id=26&sl=1')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Gỡ min/max của ô nhập để trình duyệt không chặn, test đúng logic server
+WebUI.executeJavaScript("var e=document.getElementsByName('soLuong')[0]; e.removeAttribute('min'); e.removeAttribute('max');", null)
+
+WebUI.setText(findTestObject('Page_Gi hng  n vt ngon/input_soLuong'), '0')
+
+WebUI.click(findTestObject('Page_Gi hng  n vt ngon/button_Cp nht'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Server ép về 1, sản phẩm vẫn còn trong giỏ
+WebUI.verifyElementAttributeValue(findTestObject('Page_Gi hng  n vt ngon/input_soLuong'), 'value', '1', 5, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('270.000', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextNotPresent('Giỏ hàng đang trống', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+
+WebUI.closeBrowser()
+=== TC_GH_05_CAP_NHAT_VUOT_TON
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/GioHang/Them?id=26&sl=1')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.executeJavaScript("var e=document.getElementsByName('soLuong')[0]; e.removeAttribute('min'); e.removeAttribute('max');", null)
+
+WebUI.setText(findTestObject('Page_Gi hng  n vt ngon/input_soLuong'), '999')
+
+WebUI.click(findTestObject('Page_Gi hng  n vt ngon/button_Cp nht'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Server ép về tồn kho tối đa = 30
+WebUI.verifyElementAttributeValue(findTestObject('Page_Gi hng  n vt ngon/input_soLuong'), 'value', '30', 5, FailureHandling.STOP_ON_FAILURE)
+
+// 30 x 270.000 = 8.100.000
+WebUI.verifyTextPresent('8.100.000', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+
+WebUI.closeBrowser()
+=== TC_GH_06_XOA_SP
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/SanPham/ChiTiet/26')
+WebUI.waitForPageLoad(10)
+WebUI.delay(2)
+
+WebUI.click(findTestObject('Page_Bnh danisa 908g  n vt ngon/button_btnThemGio'))
+WebUI.waitForPageLoad(10)
+WebUI.delay(2)
+
+// Đã sang giỏ, sản phẩm có trong giỏ
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyElementPresent(findTestObject('Page_Gi hng  n vt ngon/input_soLuong'), 5, FailureHandling.STOP_ON_FAILURE)
+
+// Cuộn tới nút Xóa rồi bấm
+WebUI.scrollToElement(findTestObject('Page_Gi hng  n vt ngon/button_Xa'), 5)
+WebUI.delay(2)
+WebUI.click(findTestObject('Page_Gi hng  n vt ngon/button_Xa'))
+WebUI.waitForPageLoad(10)
+WebUI.delay(2)
+
+// Sau khi xóa: giỏ trống
+WebUI.verifyTextPresent('Giỏ hàng đang trống', false, FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyElementNotPresent(findTestObject('Page_Gi hng  n vt ngon/input_soLuong'), 5, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+WebUI.closeBrowser()
+=== TC_GH_07B_THEM_VUOT_TON_SERVER
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+// Gọi thẳng URL, bỏ qua giới hạn của ô input trên giao diện
+WebUI.navigateToUrl('http://localhost:61445/GioHang/Them?id=27&sl=6')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+// Server chuyển về trang chi tiết sản phẩm
+WebUI.verifyMatch(WebUI.getUrl(), '.*/SanPham/ChiTiet/27.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Thông báo từ TempData["Msg"]
+WebUI.verifyTextPresent('Không đủ hàng trong kho', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('tồn: 5', false, FailureHandling.STOP_ON_FAILURE)
+
+// Giỏ hàng vẫn trống
+WebUI.navigateToUrl('http://localhost:61445/GioHang')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.verifyTextPresent('Giỏ hàng đang trống', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+
+WebUI.closeBrowser()
+=== TC_GH_07_THEM_VUOT_TON
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/SanPham/ChiTiet/27')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+WebUI.verifyTextPresent('Bánh cosy', false, FailureHandling.STOP_ON_FAILURE)
+
+// Nhập số lượng 6 (tồn chỉ có 5) qua form như người dùng thật
+WebUI.setText(findTestObject('Page_Bnh cosy  n vt ngon/input_soLuongMua'), '6')
+
+WebUI.click(findTestObject('Page_Bnh cosy  n vt ngon/button_btnThemGio'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(2)
+
+// Server từ chối: vẫn ở trang chi tiết, không sang giỏ hàng
+WebUI.verifyMatch(WebUI.getUrl(), '.*/SanPham/ChiTiet/27.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Người dùng nhìn thấy thông báo lỗi
+WebUI.verifyTextPresent('Không đủ hàng trong kho', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('tồn: 5', false, FailureHandling.STOP_ON_FAILURE)
+
+// Giỏ hàng vẫn trống
+WebUI.navigateToUrl('http://localhost:61445/GioHang')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.verifyTextPresent('Giỏ hàng đang trống', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+
+WebUI.closeBrowser()
+=== TC_TK_01_TU_KHOA_TEN
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/SanPham')
+
+WebUI.waitForPageLoad(10)
+
+// Gõ từ khóa rồi nhấn Enter để tìm kiếm
+WebUI.setText(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), 'Hura')
+
+WebUI.sendKeys(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), Keys.chord(Keys.ENTER))
+
+WebUI.waitForPageLoad(10)
+
+// Kiểm tra URL có tham số q=Hura
+String url = WebUI.getUrl()
+
+WebUI.verifyMatch(url, '.*q=Hura.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Kiểm tra kết quả
+WebUI.verifyTextPresent('Bánh Bông Lan Hura 25g', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Hiển thị 1–1 của 1 kết quả', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_TK_02_TU_KHOA_DANH_MUC
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/SanPham')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.setText(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), 'Snack')
+
+WebUI.sendKeys(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), Keys.chord(Keys.ENTER))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.verifyMatch(WebUI.getUrl(), '.*q=Snack.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Hiển thị 1–9 của 9 kết quả', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('snack khoai tây', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('snack vị cua', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextNotPresent('Bánh Bông Lan Hura 25g', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+
+=== TC_TK_03_CHU_HOA
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/SanPham')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.setText(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), 'HURA')
+
+WebUI.sendKeys(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), Keys.chord(Keys.ENTER))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.verifyMatch(WebUI.getUrl(), '.*q=HURA.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Hiển thị 1–1 của 1 kết quả', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Bánh Bông Lan Hura 25g', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextNotPresent('snack khoai tây', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_TK_04_KHONG_TON_TAI
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/SanPham')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.setText(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), 'xyzabc123')
+
+WebUI.sendKeys(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), Keys.chord(Keys.ENTER))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.verifyMatch(WebUI.getUrl(), '.*q=xyzabc123.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Không có sản phẩm phù hợp.', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Hiển thị 0–0 của 0 kết quả', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextNotPresent('snack khoai tây', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_TK_05_RONG
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/SanPham')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'))
+
+WebUI.sendKeys(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), Keys.chord(Keys.ENTER))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.verifyTextNotPresent('Không có sản phẩm phù hợp.', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Hiển thị 1–9 của', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextNotPresent('Hiển thị 0–0', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Bánh Bông Lan Hura 25g', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_TK_06_KY_TU_DAC_BIET
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/SanPham')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.setText(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), '@#$%')
+
+WebUI.sendKeys(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), Keys.chord(Keys.ENTER))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.verifyTextPresent('Không có sản phẩm phù hợp.', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Hiển thị 0–0 của 0 kết quả', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextNotPresent('Server Error', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextNotPresent('snack khoai tây', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_TK_07_KHONG_DAU
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/SanPham')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.setText(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), 'banh')
+
+WebUI.sendKeys(findTestObject('Page_Trang ch  n vt ngon/input_Tm kim'), Keys.chord(Keys.ENTER))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.verifyMatch(WebUI.getUrl(), '.*q=banh.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Không có sản phẩm phù hợp.', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('Hiển thị 0–0 của 0 kết quả', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextNotPresent('Bánh Bông Lan Hura 25g', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_DN_01_USER
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('http://localhost:61445/')
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/div_n vt ngon'))
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_NG NHP'))
+WebUI.delay(3)
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_email'), 'khachtest@doanvat.vn')
+WebUI.delay(3)
+WebUI.setEncryptedText(findTestObject('Page_ng nhp  n vt ngon/input_loginPassword'), 'qmo2F3deHps=')
+WebUI.delay(3)
+WebUI.click(findTestObject('Page_ng nhp  n vt ngon/input_loginPassword'))
+WebUI.delay(3)
+WebUI.click(findTestObject('Page_ng nhp  n vt ngon/i_bi bi-eye'))
+WebUI.delay(3)
+WebUI.setEncryptedText(findTestObject('Page_ng nhp  n vt ngon/input_loginPassword'), 'cvW8qx4B2o1WegCEDy41Xg==')
+WebUI.delay(3)
+WebUI.click(findTestObject('Page_ng nhp  n vt ngon/button_ng nhp'))
+WebUI.delay(3)
+WebUI.closeBrowser()
+
+
+=== TC_DN_02_ADMIN
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('http://localhost:61445/')
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_NG NHP'))
+
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_email'), 'admin@doanvat.vn')
+
+WebUI.setEncryptedText(findTestObject('Page_ng nhp  n vt ngon/input_loginPassword'), '/5S6MFFLcE4mlsixtc6/Tg==')
+
+WebUI.click(findTestObject('Page_ng nhp  n vt ngon/button_ng nhp'))
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(3)
+
+String url = WebUI.getUrl()
+
+WebUI.verifyMatch(url, '.*localhost:\\d+/Admin.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.closeBrowser()
+
+=== TC_DN_03_USER_SAI_MK
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('http://localhost:61445/')
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_NG NHP'))
+
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_email'), 'khachtest@doanvat.vn')
+
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_loginPassword'), 'saimatkhau')
+
+WebUI.click(findTestObject('Page_ng nhp  n vt ngon/button_ng nhp'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(3)
+
+WebUI.verifyTextPresent('Email hoặc mật khẩu không đúng.', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_DN_04_ADMIN_SAI_MK
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('http://localhost:61445/')
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_NG NHP'))
+
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_email'), 'admin@doanvat.vn')
+
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_loginPassword'), 'saimatkhau')
+
+WebUI.click(findTestObject('Page_ng nhp  n vt ngon/button_ng nhp'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(3)
+
+WebUI.verifyTextPresent('Email hoặc mật khẩu không đúng.', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_DN_05_TRONG_EMAIL
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('http://localhost:61445/')
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_NG NHP'))
+
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_loginPassword'), 'saimatkhau')
+
+WebUI.click(findTestObject('Page_ng nhp  n vt ngon/button_ng nhp'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(3)
+
+WebUI.verifyTextPresent('Nhập email', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_DN_06_TRONG_MK
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('http://localhost:61445/')
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_NG NHP'))
+
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_email'), 'khachtest@doanvat.vn')
+
+WebUI.click(findTestObject('Page_ng nhp  n vt ngon/button_ng nhp'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(3)
+
+WebUI.verifyTextPresent('Nhập mật khẩu', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_DN_07__EMAIL_CHUA_DK
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('http://localhost:61445/')
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_NG NHP'))
+
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_email'), 'khongco@doanvat.vn')
+
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_loginPassword'), 'saimatkhau')
+
+WebUI.click(findTestObject('Page_ng nhp  n vt ngon/button_ng nhp'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(3)
+
+WebUI.verifyTextPresent('Email hoặc mật khẩu không đúng.', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_DN_08_USER_VAO_ADMIN
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('http://localhost:61445/')
+
+WebUI.click(findTestObject('Page_Trang ch  n vt ngon/a_NG NHP'))
+
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_email'), 'khachtest@doanvat.vn')
+
+WebUI.setText(findTestObject('Page_ng nhp  n vt ngon/input_loginPassword'), 'Test@1234')
+
+WebUI.click(findTestObject('Page_ng nhp  n vt ngon/button_ng nhp'))
+
+WebUI.waitForPageLoad(10)
+
+WebUI.navigateToUrl('http://localhost:61445/Admin')
+
+WebUI.waitForPageLoad(10)
+
+WebUI.delay(3)
+
+String url = WebUI.getUrl()
+
+WebUI.verifyMatch(url, '.*localhost:\\d+/Account/Login.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.closeBrowser()
+=== TC_DH_01_TIEN_MAT_SUCESS
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+WebUI.maximizeWindow()
+
+// Vào thẳng trang chi tiết Bánh Bông Lan Hura 25g (id=24)
+WebUI.navigateToUrl('http://localhost:61445/SanPham/ChiTiet/24')
+WebUI.waitForPageLoad(10)
+WebUI.delay(2)
+
+// Thêm vào giỏ, tự chuyển sang /GioHang
+WebUI.click(findTestObject('Page_Bnh Bng Lan Hura 25g  n vt ngon/button_btnThemGio'))
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.delay(2)
+
+// Sang trang đặt hàng
+WebUI.click(findTestObject('Page_Gi hng  n vt ngon/a_t hng  Thanh ton'))
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/DatHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Điền thông tin nhận hàng
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/input_TenKhachHang'), 'Nguyễn Huy Hoàng')
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/input_SoDienThoai'), '0348320822')
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/textarea_DiaChiGiao'), 'Thành phố lào cai')
+WebUI.selectOptionByValue(findTestObject('Page_t hng  n vt ngon/select_TinhThanh'), 'Lào Cai', false)
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/textarea_GhiChu'), 'sau trường nguyễn du số nhà 61')
+WebUI.delay(2)
+
+// Phí ship miền Bắc = 15000 (OPTIONAL: nếu định dạng khác thì chỉ cảnh báo)
+WebUI.verifyElementAttributeValue(findTestObject('Page_t hng  n vt ngon/input_PhiVanChuyen'), 'value', '15000', 5, FailureHandling.OPTIONAL)
+
+// Xác nhận đặt hàng
+WebUI.click(findTestObject('Page_t hng  n vt ngon/button_Xc nhn t hng'))
+WebUI.waitForPageLoad(10)
+WebUI.delay(2)
+
+// Kết quả
+WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/HoanTat.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyTextPresent('Đặt hàng thành công', false, FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyTextPresent('DH', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+WebUI.closeBrowser()
+=== TC_DH_02_TRONG_DIA_CHI
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+WebUI.maximizeWindow()
+
+// Thêm sản phẩm vào giỏ bằng URL (id=24 Bánh Bông Lan Hura), tự chuyển sang /GioHang
+WebUI.navigateToUrl('http://localhost:61445/GioHang/Them?id=24&sl=1')
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.delay(2)
+
+// Sang trang đặt hàng
+WebUI.click(findTestObject('Page_Gi hng  n vt ngon/a_t hng  Thanh ton'))
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/DatHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Điền thông tin nhưng CỐ Ý BỎ TRỐNG địa chỉ giao hàng
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/input_TenKhachHang'), 'Nguyễn Huy Hoàng')
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/input_SoDienThoai'), '0348320822')
+WebUI.selectOptionByValue(findTestObject('Page_t hng  n vt ngon/select_TinhThanh'), 'Lào Cai', false)
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/textarea_GhiChu'), 'sau trường nguyễn du số nhà 61')
+WebUI.delay(2)
+
+// Xác nhận đặt hàng
+WebUI.click(findTestObject('Page_t hng  n vt ngon/button_Xc nhn t hng'))
+WebUI.waitForPageLoad(10)
+WebUI.delay(2)
+
+// Kết quả: không tạo đơn, vẫn ở trang đặt hàng, hiện thông báo lỗi
+WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/DatHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyTextPresent('Nhập địa chỉ giao hàng', false, FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyTextNotPresent('Đặt hàng thành công', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+WebUI.closeBrowser()
+=== TC_DH_03_KHONG_CHON_TINH_THANH
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+WebUI.maximizeWindow()
+
+// Thêm sản phẩm vào giỏ bằng URL (id=24), tự chuyển sang /GioHang
+WebUI.navigateToUrl('http://localhost:61445/GioHang/Them?id=24&sl=1')
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.delay(2)
+
+// Sang trang đặt hàng
+WebUI.click(findTestObject('Page_Gi hng  n vt ngon/a_t hng  Thanh ton'))
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/DatHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Điền thông tin
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/input_TenKhachHang'), 'Nguyễn Huy Hoàng')
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/input_SoDienThoai'), '0348320822')
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/textarea_DiaChiGiao'), 'Thành phố lào cai')
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/textarea_GhiChu'), 'sau trường nguyễn du số nhà 61')
+
+// Trang chọn sẵn Hà Nội -> bỏ chọn tỉnh/thành để test đúng "không chọn"
+WebUI.executeJavaScript("""
+var s = document.getElementsByName('TinhThanh')[0];
+s.selectedIndex = -1;
+s.value = '';
+""", null)
+WebUI.delay(2)
+
+// Bỏ kiểm tra của trình duyệt để test đúng logic server
+WebUI.executeJavaScript("var f=document.getElementsByName('TinhThanh')[0].form; if(f) f.noValidate=true;", null)
+
+// Xác nhận đặt hàng
+WebUI.click(findTestObject('Page_t hng  n vt ngon/button_Xc nhn t hng'))
+WebUI.waitForPageLoad(10)
+WebUI.delay(2)
+
+// Kết quả: không tạo đơn, vẫn ở trang đặt hàng, hiện thông báo lỗi
+WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/DatHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyTextPresent('Chọn tỉnh/thành nhận hàng', false, FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyTextNotPresent('Đặt hàng thành công', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+WebUI.closeBrowser()
+=== TC_DH_04_PHI_SHIP_HA_NOI_15K
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+WebUI.maximizeWindow()
+
+// Thêm sản phẩm vào giỏ bằng URL (id=24), tự chuyển sang /GioHang
+WebUI.navigateToUrl('http://localhost:61445/GioHang/Them?id=24&sl=1')
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.delay(2)
+
+// Sang trang đặt hàng
+WebUI.click(findTestObject('Page_Gi hng  n vt ngon/a_t hng  Thanh ton'))
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/DatHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Dropdown tỉnh/thành
+TestObject selTinh = new TestObject('selTinh')
+selTinh.addProperty('xpath', com.kms.katalon.core.testobject.ConditionType.EQUALS, "//select[@name='TinhThanh']")
+
+// Đổi sang TP.HCM rồi về Hà Nội để chắc chắn sự kiện onchange được kích hoạt
+WebUI.selectOptionByLabel(selTinh, 'TP. Hồ Chí Minh', false)
+WebUI.delay(1)
+WebUI.selectOptionByLabel(selTinh, 'Hà Nội', false)
+WebUI.delay(2)
+
+// Kết quả: phí vận chuyển = 15.000
+String body = WebUI.executeJavaScript("return document.body.innerText", null)
+WebUI.verifyMatch(body, '(?s).*15[.,]?000.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+WebUI.closeBrowser()
+=== TC_DH_05_PHI_SHIP_HCM_20K
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+WebUI.maximizeWindow()
+
+// Thêm sản phẩm vào giỏ bằng URL (id=24), tự chuyển sang /GioHang
+WebUI.navigateToUrl('http://localhost:61445/GioHang/Them?id=24&sl=1')
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.delay(2)
+
+// Sang trang đặt hàng
+WebUI.click(findTestObject('Page_Gi hng  n vt ngon/a_t hng  Thanh ton'))
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/DatHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Chọn TP. Hồ Chí Minh
+TestObject selTinh = new TestObject('selTinh')
+selTinh.addProperty('xpath', com.kms.katalon.core.testobject.ConditionType.EQUALS, "//select[@name='TinhThanh']")
+
+WebUI.selectOptionByLabel(selTinh, 'TP. Hồ Chí Minh', false)
+WebUI.delay(2)
+
+// Kết quả: phí vận chuyển = 20.000
+String body = WebUI.executeJavaScript("return document.body.innerText", null)
+WebUI.verifyMatch(body, '(?s).*20[.,]?000.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+WebUI.closeBrowser()
+=== TC_DH_06_GIO_TRONG_VAO_DAT_HANG
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+WebUI.maximizeWindow()
+
+// Xóa cookie để chắc chắn giỏ hàng trống (giỏ lưu theo session)
+WebUI.navigateToUrl('http://localhost:61445/')
+WebUI.waitForPageLoad(10)
+WebUI.deleteAllCookies()
+
+// Vào thẳng trang đặt hàng khi giỏ trống
+WebUI.navigateToUrl('http://localhost:61445/DonHang/DatHang')
+WebUI.waitForPageLoad(10)
+WebUI.delay(2)
+
+// Kết quả: bị đưa về /GioHang và hiện "Giỏ hàng trống."
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyTextPresent('Giỏ hàng trống.', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+WebUI.closeBrowser()
+=== TC_DH_07_GHI_CHU_QUA_500_KY_TU
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+WebUI.maximizeWindow()
+
+// Thêm sản phẩm vào giỏ bằng URL (id=24), tự chuyển sang /GioHang
+WebUI.navigateToUrl('http://localhost:61445/GioHang/Them?id=24&sl=1')
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.delay(2)
+
+// Sang trang đặt hàng
+WebUI.click(findTestObject('Page_Gi hng  n vt ngon/a_t hng  Thanh ton'))
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/DatHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+// Điền thông tin hợp lệ
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/input_TenKhachHang'), 'Nguyễn Huy Hoàng')
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/input_SoDienThoai'), '0348320822')
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/textarea_DiaChiGiao'), 'Thành phố lào cai')
+
+// Ghi chú đúng 501 ký tự: set bằng JS, gỡ maxlength và tắt validate của trình duyệt để test logic server
+String note501 = 'a' * 501
+WebUI.executeJavaScript("""
+var g = document.getElementsByName('GhiChu')[0];
+g.removeAttribute('maxlength');
+g.value = arguments[0];
+var f = g.form; if (f) f.noValidate = true;
+""", Arrays.asList(note501))
+WebUI.delay(1)
+
+// Xác nhận đặt hàng
+WebUI.click(findTestObject('Page_t hng  n vt ngon/button_Xc nhn t hng'))
+WebUI.waitForPageLoad(10)
+WebUI.delay(2)
+
+// Kết quả: không tạo đơn, vẫn ở trang đặt hàng, có báo lỗi độ dài
+WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/DatHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyTextNotPresent('Đặt hàng thành công', false, FailureHandling.STOP_ON_FAILURE)
+
+String body = WebUI.executeJavaScript("return document.body.innerText", null)
+WebUI.verifyMatch(body, '(?s).*500.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
+WebUI.closeBrowser()
+=== TC_DH_08 (MoMo)
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('http://localhost:61445/GioHang/Them?id=24&sl=1')
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
+WebUI.delay(2)
+
+WebUI.click(findTestObject('Page_Gi hng  n vt ngon/a_t hng  Thanh ton'))
+WebUI.waitForPageLoad(10)
+WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/DatHang.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/input_TenKhachHang'), 'Nguyễn Huy Hoàng')
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/input_SoDienThoai'), '0348320822')
+WebUI.setText(findTestObject('Page_t hng  n vt ngon/textarea_DiaChiGiao'), 'Thành phố lào cai')
+WebUI.selectOptionByValue(findTestObject('Page_t hng  n vt ngon/select_TinhThanh'), 'Hà Nội', false)
+WebUI.selectOptionByValue(findTestObject('Page_t hng  n vt ngon/select_HinhThucThanhToan'), 'MoMo', false)
+WebUI.delay(1)
+
+WebUI.click(findTestObject('Page_t hng  n vt ngon/button_Xc nhn t hng'))
+
+// 1. Chờ vào cổng MoMo
+WebUI.waitForElementPresent(findTestObject('Page_Cng thanh ton MoMo/a_backButton'), 30, FailureHandling.STOP_ON_FAILURE)
+println('Cổng MoMo URL: ' + WebUI.getUrl())
+WebUI.verifyElementPresent(findTestObject('Page_Cng thanh ton MoMo/a_HU GIAO DCH'), 10, FailureHandling.STOP_ON_FAILURE)
+WebUI.delay(2)
+
+// 2. Bấm nút trên cổng MoMo như luồng đã record
+WebUI.click(findTestObject('Page_Cng thanh ton MoMo/a_HU GIAO DCH'))
+
+// 3. Chờ trang thanh toán thành công (tối đa 30s)
+WebUI.waitForElementPresent(findTestObject('Page_Thanh ton MoMo thnh cng  n vt ngon/a_Tip tc mua sm'), 30, FailureHandling.STOP_ON_FAILURE)
+WebUI.waitForPageLoad(15)
+println('Trang kết quả URL: ' + WebUI.getUrl())
+WebUI.takeScreenshot('D:/test_case/tc08_momo_thanh_cong.png')
+
+// 4. Kết quả: hiện trang thanh toán thành công
+WebUI.verifyElementPresent(findTestObject('Page_Thanh ton MoMo thnh cng  n vt ngon/a_Tip tc mua sm'), 10, FailureHandling.STOP_ON_FAILURE)
+String body = WebUI.executeJavaScript("return document.body.innerText", null)
+WebUI.verifyMatch(body, '(?s).*(?i)thành công.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(3)
+WebUI.closeBrowser()

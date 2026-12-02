@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_HinhThucThanhToan</name>
+   <tag></tag>
+   <elementGuidId>a8d9911a-63b2-43a8-bc39-1ed882d9130a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#HinhThucThanhToan</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'HinhThucThanhToan']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#HinhThucThanhToan</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>d3352fd7-d3e4-4b8b-b15c-5f80da14f073</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-select</value>
+      <webElementGuid>04467388-7a8e-4c32-b51b-d4bfd5f8e635</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-val</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>f324804c-db62-4fdc-a9c9-2184f9caa049</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-val-required</name>
+      <type>Main</type>
+      <value>The HinhThucThanhToan field is required.</value>
+      <webElementGuid>023cd68f-8d7c-497c-b8cb-de007c983ad2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>HinhThucThanhToan</value>
+      <webElementGuid>0a30e729-adf6-450e-9a6d-1fbd24bf7ee8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>HinhThucThanhToan</value>
+      <webElementGuid>e0dc088d-d239-4c7a-a460-50dac0bdab45</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Tiền mặt khi nhận hàng
+VNPay
+MoMo
+</value>
+      <webElementGuid>08228fdc-c6b8-4391-ab06-e9daaabb0be9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f358b4801eda2268af05be2c97d82b2b</value>
+      <webElementGuid>f4771f9e-5e1a-418f-8732-dcce4cb8d7e7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'HinhThucThanhToan']</value>
+      <webElementGuid>0d6c4c54-5137-4dc7-829d-d318790984c1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'HinhThucThanhToan']</value>
+      <webElementGuid>909eeae2-f191-42b3-810c-a36b3016274e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'HinhThucThanhToan' and @name = 'HinhThucThanhToan' and (text() = 'Tiền mặt khi nhận hàng
+VNPay
+MoMo
+' or . = 'Tiền mặt khi nhận hàng
+VNPay
+MoMo
+')]</value>
+      <webElementGuid>c000c866-e97f-49a1-a39c-68c05e92602e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
