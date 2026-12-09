@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>VNPay Sandbox thẻ NCB không đủ số dư (9704195798459170488)</description>
+   <name>TC_VNP_06_THE_KHONG_DU_SO_DU</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>b1b2c3d4-0006-4a1b-9c2d-000000000006</testCaseGuid>
+</TestCaseEntity>

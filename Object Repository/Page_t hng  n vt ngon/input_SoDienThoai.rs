@@ -6,16 +6,16 @@
    <elementGuidId>a068b428-e7ad-4702-8c2d-46c5443814f2</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>#SoDienThoai</value>
+         <key>BASIC</key>
+         <value>//*[@id = 'SoDienThoai' and @name = 'SoDienThoai' and @type = 'text']</value>
       </entry>
       <entry>
          <key>XPATH</key>
          <value>//*[@id = 'SoDienThoai']</value>
       </entry>
       <entry>
-         <key>BASIC</key>
-         <value>//*[@id = 'SoDienThoai' and @name = 'SoDienThoai' and @type = 'text']</value>
+         <key>CSS</key>
+         <value>#SoDienThoai</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>da889515-9f14-4022-9fd8-3057fcc1799e</webElementGuid>
+      <webElementGuid>c267a354-e8a7-492d-8fa3-926c02467666</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -41,7 +41,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control</value>
-      <webElementGuid>f05150ee-b2cf-4974-9f20-500c8948425f</webElementGuid>
+      <webElementGuid>c85186e0-ba92-4048-bb67-e4da526f1e8a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,15 +49,15 @@
       <name>data-val</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>dde9ffe1-c54f-47e1-b493-07ab9c456b0c</webElementGuid>
+      <webElementGuid>41ecc2e1-4a71-48f6-98b4-caeb849b0775</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>data-val-length</name>
       <type>Main</type>
-      <value>The field SoDienThoai must be a string with a maximum length of 15.</value>
-      <webElementGuid>792e2056-2084-427e-b6f3-d40b631d5a6d</webElementGuid>
+      <value>Số điện thoại không được vượt quá 15 ký tự</value>
+      <webElementGuid>fdd2af69-2ff3-45cf-8c70-c0d0728905ed</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>data-val-length-max</name>
       <type>Main</type>
       <value>15</value>
-      <webElementGuid>e7323b62-c328-41fe-b4dc-e2b7b109377b</webElementGuid>
+      <webElementGuid>aa1bdc70-be40-4c90-afcd-f9f82bb1cd17</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -73,7 +73,7 @@
       <name>id</name>
       <type>Main</type>
       <value>SoDienThoai</value>
-      <webElementGuid>6964d7a6-00b4-4073-85b9-5e0ba27747ff</webElementGuid>
+      <webElementGuid>b00b1d59-edeb-426d-8c82-56802e7aebbc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -81,7 +81,7 @@
       <name>name</name>
       <type>Main</type>
       <value>SoDienThoai</value>
-      <webElementGuid>56d46f7a-9825-4f6c-aa94-da09eb1562c0</webElementGuid>
+      <webElementGuid>f81474bc-e919-49e2-9140-ce9db56a5c28</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -89,7 +89,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>a9ed8ebd-501a-4580-baa7-e5d160cfc1ce</webElementGuid>
+      <webElementGuid>c7155555-1ec1-4b5a-8c69-c9e8304f44e6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-f5fbfb99302088eabda98f81cc896374</value>
-      <webElementGuid>5d5b1e46-4c6f-460b-b433-1405a5a70489</webElementGuid>
+      <webElementGuid>6d9f1140-85eb-4048-a99d-c097e9bd761f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -105,7 +105,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@id = 'SoDienThoai']</value>
-      <webElementGuid>c22171ed-fb31-4a5b-82e1-ab8c7ce1dd68</webElementGuid>
+      <webElementGuid>d0458b3b-8985-4978-8c12-a62019bcf357</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -113,7 +113,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@id = 'SoDienThoai']</value>
-      <webElementGuid>e4514730-06ca-4306-9560-0993e82fd173</webElementGuid>
+      <webElementGuid>c6ede45d-a773-4b5d-8177-8c19f3452791</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -121,6 +121,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@id = 'SoDienThoai' and @name = 'SoDienThoai' and @type = 'text']</value>
-      <webElementGuid>98638b46-04ff-4a7a-a198-ed50a1fa82b8</webElementGuid>
+      <webElementGuid>5c7445df-8fb7-4760-b7db-c30cf307c6a1</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

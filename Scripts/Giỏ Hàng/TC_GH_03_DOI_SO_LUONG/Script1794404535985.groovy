@@ -42,6 +42,8 @@ WebUI.waitForPageLoad(10)
 WebUI.delay(2)
 
 // Đã ở giỏ hàng, giá sau giảm 270.000
+WebUI.navigateToUrl('http://localhost:61445/GioHang')
+WebUI.waitForPageLoad(10)
 WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
 
 WebUI.verifyTextPresent('Bánh danisa', false, FailureHandling.STOP_ON_FAILURE)

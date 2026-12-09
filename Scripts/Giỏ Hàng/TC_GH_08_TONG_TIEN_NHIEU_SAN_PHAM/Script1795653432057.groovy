@@ -37,6 +37,8 @@ WebUI.waitForPageLoad(10)
 WebUI.delay(2)
 
 // Kết quả: ở trang giỏ, tổng = 75.000
+WebUI.navigateToUrl('http://localhost:61445/GioHang')
+WebUI.waitForPageLoad(10)
 WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
 WebUI.verifyTextPresent('75.000', false, FailureHandling.STOP_ON_FAILURE)
 WebUI.verifyTextNotPresent('Giỏ hàng đang trống', false, FailureHandling.STOP_ON_FAILURE)

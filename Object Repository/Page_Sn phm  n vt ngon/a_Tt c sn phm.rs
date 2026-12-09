@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Tt c sn phm</name>
+   <tag></tag>
+   <elementGuidId>deec71fd-e91c-4bd5-b5a6-ed7ea76d24e5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-item ') and (@href = '/SanPham')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.dropdown-item[href=&quot;\/SanPham&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>1beac1c9-f136-4ecd-8446-26a057d449da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dropdown-item</value>
+      <webElementGuid>70f7c1e5-d94f-47f8-acfe-e495dc88b5a6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/SanPham</value>
+      <webElementGuid>905b54b0-b489-4b39-9069-adb424eb3724</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Tất cả sản phẩm</value>
+      <webElementGuid>bf94f454-4a32-4fc1-8b59-3ba5c292a3f1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-173fd9ef58b0e31cd81ccff7b782ff1f</value>
+      <webElementGuid>e03b1061-a48f-4e3e-8ba6-ba6390e7e99d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-item ') and (@href = '/SanPham')]</value>
+      <webElementGuid>d339bb5f-86ee-48ab-8f04-0280019076c4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-item ') and (@href = '/SanPham')]</value>
+      <webElementGuid>382afaa0-6300-4675-b39b-d255a64a065f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/SanPham' and (text() = 'Tất cả sản phẩm' or . = 'Tất cả sản phẩm')]</value>
+      <webElementGuid>7452dc60-678b-4ba8-99ec-57dd302c754d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

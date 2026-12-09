@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Mua ngay sản phẩm -> chọn thanh toán MoMo -> chuyển sang cổng QR MoMo</description>
+   <name>TC_MM_05_MOMO_MUA_NGAY</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>b1b2c3d4-0005-4a1b-9c2d-111111111105</testCaseGuid>
+</TestCaseEntity>

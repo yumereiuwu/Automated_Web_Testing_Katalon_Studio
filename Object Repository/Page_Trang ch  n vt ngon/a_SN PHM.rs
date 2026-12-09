@@ -6,16 +6,16 @@
    <elementGuidId>9d60959b-5852-4864-8fa6-7f149f8908d1</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>.nav-item:nth-child(3) .nav-link.dropdown-toggle</value>
+         <key>BASIC</key>
+         <value>//*[@href = '#' and (text() = 'SẢN PHẨM' or . = 'SẢN PHẨM')]</value>
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//a[contains(@class,'dropdown-toggle') and normalize-space()='SẢN PHẨM']</value>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' nav-item ') and (position() = 3)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' nav-link ') and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-toggle ')]</value>
       </entry>
       <entry>
-         <key>BASIC</key>
-         <value>//*[@href = '#' and (text() = 'SẢN PHẨM' or . = 'SẢN PHẨM')]</value>
+         <key>CSS</key>
+         <value>.nav-item:nth-child(3) .nav-link.dropdown-toggle</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>c56b6695-05de-4747-9a65-57917b4503d3</webElementGuid>
+      <webElementGuid>946fa32e-6bf5-47cd-9702-e025835a82f9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -41,7 +41,7 @@
       <name>class</name>
       <type>Main</type>
       <value>nav-link dropdown-toggle</value>
-      <webElementGuid>fea704fc-5332-4302-9dcd-653020fbd830</webElementGuid>
+      <webElementGuid>216b024f-7f34-4635-9f38-38951a211567</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -49,7 +49,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
-      <webElementGuid>a1dc4818-a487-4e12-bd14-72fba009bd6d</webElementGuid>
+      <webElementGuid>5e02d87b-ff8d-47ec-b9cf-441ee7ed73ff</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -57,7 +57,7 @@
       <name>role</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>c026a5ec-bf03-45fd-a7dc-f4c322c5e6b8</webElementGuid>
+      <webElementGuid>f8976c54-6a2c-4655-ade8-3770d035ef86</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>data-bs-toggle</name>
       <type>Main</type>
       <value>dropdown</value>
-      <webElementGuid>adf49278-b895-4c9b-95ca-18f72960b678</webElementGuid>
+      <webElementGuid>a1ae4fc1-2474-4767-9b85-7a19c0b1184c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>aria-expanded</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>3e39fa6c-5eee-4d0d-a705-44e0878fedf9</webElementGuid>
+      <webElementGuid>3c1499cd-090c-4b32-aab2-1d27d336a1c3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -81,7 +81,7 @@
       <name>text</name>
       <type>Main</type>
       <value>SẢN PHẨM</value>
-      <webElementGuid>2d8317e3-8302-443b-9634-2d7929a6b904</webElementGuid>
+      <webElementGuid>34b069b6-2de9-4a9c-9dde-19590ecd4ce3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-b83f896f27105baad7512442a0653579</value>
-      <webElementGuid>8f678d52-b73c-4bca-a67c-5b57c0303357</webElementGuid>
+      <webElementGuid>f0ee0c7b-49e0-4fa9-8a68-018a6f983a3a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' nav-item ') and (position() = 3)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' nav-link ') and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-toggle ')]</value>
-      <webElementGuid>1d9171bb-9087-44de-9b9b-164a5f5026ce</webElementGuid>
+      <webElementGuid>7e9d9777-b9ce-4169-8e3d-48a960cbde72</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -105,7 +105,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' nav-item ') and (position() = 3)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' nav-link ') and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-toggle ')]</value>
-      <webElementGuid>a412d129-5e58-42ac-98f7-e18678efa22e</webElementGuid>
+      <webElementGuid>979461df-8d47-4785-8fe9-9386abab08ac</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -113,6 +113,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = '#' and (text() = 'SẢN PHẨM' or . = 'SẢN PHẨM')]</value>
-      <webElementGuid>ad286dfb-b546-4519-9942-5652fe178b66</webElementGuid>
+      <webElementGuid>d36b82ab-3b36-4c34-98b3-39f69d41588f</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

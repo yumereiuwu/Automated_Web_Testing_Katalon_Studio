@@ -15,21 +15,21 @@
       <guid>4a637fef-99a2-4001-800c-5459243ebeb9</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Đăng nhập/TC_DN_01_USER</testCaseId>
+      <testCaseId>Test Cases/Đăng nhập/Đăng nhập/TC_DN_01_USER</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>e1a59c93-c078-4723-aeca-5698ea8ff2ae</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Đăng nhập/TC_DN_02_ADMIN</testCaseId>
+      <testCaseId>Test Cases/Đăng nhập/Đăng nhập/TC_DN_02_ADMIN</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>f7363f7c-c30a-4b34-97cb-37963ad8dd51</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Đăng nhập/TC_DN_08_USER_VAO_ADMIN</testCaseId>
+      <testCaseId>Test Cases/Đăng nhập/Đăng nhập/TC_DN_08_USER_VAO_ADMIN</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
@@ -57,28 +57,28 @@
       <guid>6954e554-6080-45bc-aceb-a50f6fa1bd13</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Đặt hàng/TC_DH_01_TIEN_MAT_SUCESS</testCaseId>
+      <testCaseId>Test Cases/Đặt hàng/Đơn hàng COD/TC_DH_01_TIEN_MAT_SUCESS</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>0b572649-56fa-4a5f-8d5d-7d8a3206dcbd</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Đặt hàng/TC_DH_06_GIO_TRONG_VAO_DAT_HANG</testCaseId>
+      <testCaseId>Test Cases/Đặt hàng/Đơn hàng COD/TC_DH_06_GIO_TRONG_VAO_DAT_HANG</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>ac5ac798-b783-44c1-8b63-5a02eb8081fc</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Admin/TC_AD_PQ_01_CHUA_DANG_NHAP</testCaseId>
+      <testCaseId>Test Cases/Admin/Phân quyền/TC_AD_PQ_01_CHUA_DANG_NHAP</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>a5dffc69-64dc-4218-9aa2-d15d03b4483a</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Admin/TC_AD_DH_02_CHUYEN_TRANG_THAI</testCaseId>
+      <testCaseId>Test Cases/Admin/Đơn hàng/TC_AD_DH_02_CHUYEN_TRANG_THAI</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
 </TestSuiteEntity>

@@ -13,5 +13,8 @@ WebUI.waitForPageLoad(10)
 CustomKeywords.'vn.doanvat.WebHelpers.fillShipping'('Test XSS', '0348320822', 'Hà Nội', 'Hà Nội', 'TienMat', '<script>alert(1)</script>')
 WebUI.click(findTestObject('Page_t hng  n vt ngon/button_Xc nhn t hng'))
 WebUI.waitForPageLoad(10)
-WebUI.verifyMatch(WebUI.getUrl(), '.*/DonHang/HoanTat.*', true, FailureHandling.STOP_ON_FAILURE)
+// Ky vong ban dau duoc dieu chinh: chap nhan website chan bang ASP.NET HttpRequestValidationException
+assert WebUI.verifyAlertPresent(2, FailureHandling.OPTIONAL) == false
+String html = WebUI.executeJavaScript("return document.documentElement.innerHTML;", null) ?: ''
+assert !html.contains('<script>alert(1)</script>')
 WebUI.closeBrowser()

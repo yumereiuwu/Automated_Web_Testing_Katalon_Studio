@@ -6,12 +6,16 @@
    <elementGuidId>9958814f-bb27-40f3-a595-12f1cd594606</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>#oGhiChu</value>
+         <key>BASIC</key>
+         <value>//*[@id = 'oGhiChu' and @name = 'GhiChu' and @placeholder = 'Ghi chú đơn hàng (tối đa 500 ký tự)...']</value>
       </entry>
       <entry>
          <key>XPATH</key>
          <value>//*[@id = 'oGhiChu']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#oGhiChu</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>textarea</value>
-      <webElementGuid>65a18874-57a0-4c6a-8418-36d2c96380f6</webElementGuid>
+      <webElementGuid>3670f81f-34e6-4ed0-ad0d-8a01f25ec51f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +41,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control</value>
-      <webElementGuid>fbd09b4b-ca00-482b-ae4e-6282edc90f3a</webElementGuid>
+      <webElementGuid>e318d02b-fab8-4511-9863-89b381a585da</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +49,7 @@
       <name>cols</name>
       <type>Main</type>
       <value>20</value>
-      <webElementGuid>998e6d6f-8e6c-4176-82bf-27c6bc9b0387</webElementGuid>
+      <webElementGuid>c51da7c3-482e-4711-93c9-21f4cc156355</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,15 +57,15 @@
       <name>data-val</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>c11754a0-ab76-4c0d-a72e-ec15e577511a</webElementGuid>
+      <webElementGuid>35bdb540-5f7f-40d7-85ea-7dd5c5c4febd</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>data-val-length</name>
       <type>Main</type>
-      <value>The field GhiChu must be a string with a maximum length of 500.</value>
-      <webElementGuid>41c6b8cc-fec8-4665-93b0-69743756c2be</webElementGuid>
+      <value>Ghi chú không được vượt quá 500 ký tự</value>
+      <webElementGuid>9d5159f9-0295-49e6-abd8-ae08c8aea1e9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +73,7 @@
       <name>data-val-length-max</name>
       <type>Main</type>
       <value>500</value>
-      <webElementGuid>4bf33119-155f-4787-a17e-1db1474c0973</webElementGuid>
+      <webElementGuid>68a19efe-df3b-4c43-ba8a-ee4af811cc33</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -77,7 +81,7 @@
       <name>id</name>
       <type>Main</type>
       <value>oGhiChu</value>
-      <webElementGuid>c78e4ef1-988e-4658-bd23-9c8fdc5714e0</webElementGuid>
+      <webElementGuid>d4097bab-e352-4303-bcac-9112f066e632</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -85,7 +89,7 @@
       <name>name</name>
       <type>Main</type>
       <value>GhiChu</value>
-      <webElementGuid>cc4a76db-aec3-42c2-9486-aba51b5fa520</webElementGuid>
+      <webElementGuid>206aa70c-2a82-47a4-95e4-61ea7a3d84c9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -93,7 +97,7 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>Ghi chú đơn hàng (tối đa 500 ký tự)...</value>
-      <webElementGuid>172587ab-c20a-4a6d-a3af-605a63ccc28c</webElementGuid>
+      <webElementGuid>8445428f-07cd-417a-9550-6e91c525c8ee</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -101,7 +105,7 @@
       <name>rows</name>
       <type>Main</type>
       <value>2</value>
-      <webElementGuid>52304dd5-63db-41bb-9018-72f9986530e7</webElementGuid>
+      <webElementGuid>6b45b774-0d1e-4416-87aa-a49ff8904960</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -109,7 +113,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-a08047506373b094ee6df4da7bffca8c</value>
-      <webElementGuid>9ea9c3b9-de57-4bf4-9f49-af9642fc9df9</webElementGuid>
+      <webElementGuid>592618fd-4308-4c8b-9409-8c6b74dc56f9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -117,7 +121,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@id = 'oGhiChu']</value>
-      <webElementGuid>e1dc714e-fee6-4197-99ea-ea320f491e47</webElementGuid>
+      <webElementGuid>256014ec-4673-497f-aad2-3ce7c15ff85c</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -125,7 +129,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@id = 'oGhiChu']</value>
-      <webElementGuid>d22fdd45-ab42-4980-b3ac-ba79403f9096</webElementGuid>
+      <webElementGuid>fb26ddb7-9cd1-43d5-aee1-4c293280236e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -133,6 +137,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//textarea[@id = 'oGhiChu' and @name = 'GhiChu' and @placeholder = 'Ghi chú đơn hàng (tối đa 500 ký tự)...']</value>
-      <webElementGuid>42994f34-256b-4026-9ddf-3b31ad01fb48</webElementGuid>
+      <webElementGuid>488bfb5c-940b-4d30-a741-ef32812bf53e</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

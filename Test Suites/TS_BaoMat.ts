@@ -46,4 +46,11 @@
       <testCaseId>Test Cases/Bảo mật/TC_BM_05</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
+   <testCaseLink>
+      <guid>6eb041af-41bd-47e3-972f-33df7519d6ae</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Khách hàng/Giao diện/TC_KH_UI_01_MOBILE_RESPONSIVE</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
 </TestSuiteEntity>

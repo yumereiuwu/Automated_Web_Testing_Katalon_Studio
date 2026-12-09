@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Thêm vào giỏ hàng đúng số lượng trên UI, giữ nguyên ở trang Chi tiết sản phẩm</description>
+   <name>TC_GH_18_THEM_DUNG_SO_LUONG_UI</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>a1b2c3d4-1818-4a1b-9c2d-000000000018</testCaseGuid>
+</TestCaseEntity>

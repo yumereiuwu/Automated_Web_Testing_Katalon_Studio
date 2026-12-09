@@ -6,16 +6,16 @@
    <elementGuidId>964c8e24-9c09-4b34-9505-e1319a84af49</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>[name=&quot;q&quot;]</value>
+         <key>BASIC</key>
+         <value>//*[@type = 'search' and @name = 'q' and @placeholder = 'Tìm kiếm...']</value>
       </entry>
       <entry>
          <key>XPATH</key>
          <value>//*[@name = 'q']</value>
       </entry>
       <entry>
-         <key>BASIC</key>
-         <value>//*[@type = 'search' and @name = 'q' and @placeholder = 'Tìm kiếm...']</value>
+         <key>CSS</key>
+         <value>[name=&quot;q&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>2f61f8c2-e5c9-4b06-8250-cba1d34aef0f</webElementGuid>
+      <webElementGuid>4b63d5dc-d1ea-4a7d-a5dd-a0a2312e8007</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -41,7 +41,7 @@
       <name>type</name>
       <type>Main</type>
       <value>search</value>
-      <webElementGuid>3c3c76e1-51f4-4a2c-9971-d05cc99bbdd7</webElementGuid>
+      <webElementGuid>756b7391-7bf3-4e27-9216-d1e5c6ee02f2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -49,7 +49,7 @@
       <name>name</name>
       <type>Main</type>
       <value>q</value>
-      <webElementGuid>2b18da0e-9334-4141-bbb1-d1dbfc8c27a2</webElementGuid>
+      <webElementGuid>051e9b75-5ff3-4728-acdf-95fc44fb756d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -57,7 +57,7 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>Tìm kiếm...</value>
-      <webElementGuid>017ff08e-6f45-4851-b4f1-710ac56d7124</webElementGuid>
+      <webElementGuid>5005374e-57af-4860-b4f9-69fef7b0bf8a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>autocomplete</name>
       <type>Main</type>
       <value>off</value>
-      <webElementGuid>8e639dbf-06f1-4f5c-8244-135a2c58d505</webElementGuid>
+      <webElementGuid>6c8616d6-31d2-4569-98e8-6d9d23786314</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>aria-label</name>
       <type>Main</type>
       <value>Tìm kiếm sản phẩm</value>
-      <webElementGuid>135f2902-31b2-4fa3-a05c-3dae744dd665</webElementGuid>
+      <webElementGuid>77d1a5bf-c891-4d3f-9048-ec6097b7b56b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -81,7 +81,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-b2e8c039fc341264c28d09a5b68c88e4</value>
-      <webElementGuid>a01eae79-7df3-49fd-a6a5-a95d8941fa59</webElementGuid>
+      <webElementGuid>8d16f8b1-b3a7-47ee-b049-22475ba84a97</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@name = 'q']</value>
-      <webElementGuid>d6788be2-4000-4392-970f-f6cb24ef39f6</webElementGuid>
+      <webElementGuid>5c2aadbc-7beb-41cb-bd6a-a7c48de5e6cc</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@name = 'q']</value>
-      <webElementGuid>4dedbec6-77c3-436b-a9f0-f2a1253d58a8</webElementGuid>
+      <webElementGuid>91243a94-19c5-4208-9e98-e5de8c863942</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -105,6 +105,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'search' and @name = 'q' and @placeholder = 'Tìm kiếm...']</value>
-      <webElementGuid>ce771861-15ce-4451-9003-7ea2ca05c893</webElementGuid>
+      <webElementGuid>94f7d435-875a-44b6-ad7e-e416b44cb54c</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

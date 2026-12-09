@@ -36,6 +36,15 @@ WebUI.waitForPageLoad(10)
 
 WebUI.delay(2)
 
+// Thêm vào giỏ giữ nguyên ở trang Chi tiết sản phẩm và hiện thông báo thành công
+WebUI.verifyMatch(WebUI.getUrl(), '.*/SanPham/ChiTiet/27.*', true, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('vào giỏ hàng thành công!', false, FailureHandling.STOP_ON_FAILURE)
+
+WebUI.navigateToUrl('http://localhost:61445/GioHang')
+
+WebUI.waitForPageLoad(10)
+
 WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
 
 WebUI.verifyTextPresent('Bánh cosy', false, FailureHandling.STOP_ON_FAILURE)

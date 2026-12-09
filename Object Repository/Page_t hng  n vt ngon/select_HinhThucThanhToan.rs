@@ -6,12 +6,22 @@
    <elementGuidId>a8d9911a-63b2-43a8-bc39-1ed882d9130a</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>#HinhThucThanhToan</value>
+         <key>BASIC</key>
+         <value>//*[@id = 'HinhThucThanhToan' and @name = 'HinhThucThanhToan' and (text() = 'Tiền mặt khi nhận hàng
+VNPay
+MoMo
+' or . = 'Tiền mặt khi nhận hàng
+VNPay
+MoMo
+')]</value>
       </entry>
       <entry>
          <key>XPATH</key>
          <value>//*[@id = 'HinhThucThanhToan']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#HinhThucThanhToan</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +39,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
-      <webElementGuid>d3352fd7-d3e4-4b8b-b15c-5f80da14f073</webElementGuid>
+      <webElementGuid>fb89a021-2357-4cf7-afab-0477bd15ee72</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +47,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-select</value>
-      <webElementGuid>04467388-7a8e-4c32-b51b-d4bfd5f8e635</webElementGuid>
+      <webElementGuid>27350c6c-9102-4a70-b233-d72d2bbd203a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,15 +55,15 @@
       <name>data-val</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>f324804c-db62-4fdc-a9c9-2184f9caa049</webElementGuid>
+      <webElementGuid>85d2446e-70b7-48bd-b8f5-c43c4929ead3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>data-val-required</name>
       <type>Main</type>
-      <value>The HinhThucThanhToan field is required.</value>
-      <webElementGuid>023cd68f-8d7c-497c-b8cb-de007c983ad2</webElementGuid>
+      <value>Vui lòng chọn hình thức thanh toán</value>
+      <webElementGuid>4f705bf9-03e8-4d86-b496-68c67223a304</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,7 +71,7 @@
       <name>id</name>
       <type>Main</type>
       <value>HinhThucThanhToan</value>
-      <webElementGuid>0a30e729-adf6-450e-9a6d-1fbd24bf7ee8</webElementGuid>
+      <webElementGuid>ef32c9a3-b813-4915-9277-78b35df25789</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -69,7 +79,7 @@
       <name>name</name>
       <type>Main</type>
       <value>HinhThucThanhToan</value>
-      <webElementGuid>e0dc088d-d239-4c7a-a460-50dac0bdab45</webElementGuid>
+      <webElementGuid>dbfb5994-2907-494f-83cc-423e1e3d829d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -80,7 +90,7 @@
 VNPay
 MoMo
 </value>
-      <webElementGuid>08228fdc-c6b8-4391-ab06-e9daaabb0be9</webElementGuid>
+      <webElementGuid>4c6531c9-8cb4-4bf4-b07b-7de4c6c2649a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -88,7 +98,7 @@ MoMo
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-f358b4801eda2268af05be2c97d82b2b</value>
-      <webElementGuid>f4771f9e-5e1a-418f-8732-dcce4cb8d7e7</webElementGuid>
+      <webElementGuid>811843f4-1f7c-4f67-8fe1-8a292ba8e6e2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -96,7 +106,7 @@ MoMo
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@id = 'HinhThucThanhToan']</value>
-      <webElementGuid>0d6c4c54-5137-4dc7-829d-d318790984c1</webElementGuid>
+      <webElementGuid>ae70bc5d-e571-49f9-a362-c8c21b3310d0</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -104,7 +114,7 @@ MoMo
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@id = 'HinhThucThanhToan']</value>
-      <webElementGuid>909eeae2-f191-42b3-810c-a36b3016274e</webElementGuid>
+      <webElementGuid>045ce06c-cc35-4ea3-909f-eb78a1be823d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -118,6 +128,6 @@ MoMo
 VNPay
 MoMo
 ')]</value>
-      <webElementGuid>c000c866-e97f-49a1-a39c-68c05e92602e</webElementGuid>
+      <webElementGuid>4bb93488-d7f5-411d-bb35-0265a0abaeb8</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

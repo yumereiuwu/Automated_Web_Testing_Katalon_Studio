@@ -11,6 +11,8 @@ import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
 CustomKeywords.'vn.doanvat.WebHelpers.openAndGo'('/GioHang/Them?id=27&sl=2')
+WebUI.navigateToUrl(GlobalVariable.baseUrl + '/GioHang')
+WebUI.waitForPageLoad(10)
 WebUI.executeJavaScript("var e=document.getElementsByName('soLuong')[0]; e.removeAttribute('min');", null)
 WebUI.setText(findTestObject('Page_Gi hng  n vt ngon/input_soLuong'), '-5')
 WebUI.click(findTestObject('Page_Gi hng  n vt ngon/button_Cp nht'))

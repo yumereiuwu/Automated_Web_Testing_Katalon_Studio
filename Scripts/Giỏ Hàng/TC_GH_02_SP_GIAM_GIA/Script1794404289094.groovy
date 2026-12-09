@@ -44,12 +44,15 @@ WebUI.waitForPageLoad(10)
 WebUI.delay(2)
 
 // Đã chuyển sang giỏ hàng
+WebUI.navigateToUrl('http://localhost:61445/GioHang')
+WebUI.waitForPageLoad(10)
 WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
 
 WebUI.verifyTextPresent('Bánh danisa', false, FailureHandling.STOP_ON_FAILURE)
 
-// Giá sau giảm 10% (300.000 -> 270.000)
-WebUI.verifyTextPresent('270.000', false, FailureHandling.STOP_ON_FAILURE)
+// Giá sau giảm 10% (300.000 -> 270.000) ở cột Đơn giá (td[2])
+String donGiaText = WebUI.getText(new com.kms.katalon.core.testobject.TestObject('donGia').addProperty('xpath', com.kms.katalon.core.testobject.ConditionType.EQUALS, "//table[contains(@class,'cart-table')]//tbody/tr[1]/td[2]"))
+assert donGiaText.contains('270.000')
 
 WebUI.verifyTextNotPresent('Giỏ hàng đang trống', false, FailureHandling.STOP_ON_FAILURE)
 
