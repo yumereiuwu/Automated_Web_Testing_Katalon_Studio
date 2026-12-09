@@ -6,12 +6,74 @@
    <elementGuidId>15daaf3d-f1d5-4495-a417-98c295317ddd</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>.align-items-center.row</value>
+         <key>BASIC</key>
+         <value>//*[(text() = '
+                    
+                        
+                            
+                            
+                                Ăn vặt ngon
+                                Đồ ăn vặt chất lượng
+                            
+                        
+                    
+                    
+                        
+                            
+                            
+                            
+                        
+                    
+                    
+                        
+                                ĐĂNG NHẬP
+                                 · 
+                                ĐĂNG KÝ
+                        
+                        
+                            
+                            GIỎ HÀNG / 0 đ
+                            0
+                        
+                    
+                ' or . = '
+                    
+                        
+                            
+                            
+                                Ăn vặt ngon
+                                Đồ ăn vặt chất lượng
+                            
+                        
+                    
+                    
+                        
+                            
+                            
+                            
+                        
+                    
+                    
+                        
+                                ĐĂNG NHẬP
+                                 · 
+                                ĐĂNG KÝ
+                        
+                        
+                            
+                            GIỎ HÀNG / 0 đ
+                            0
+                        
+                    
+                ')]</value>
       </entry>
       <entry>
          <key>XPATH</key>
          <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' align-items-center ') and contains(concat(' ', normalize-space(@class), ' '), ' row ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.align-items-center.row</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +91,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>d99f8328-e8f2-4b84-97c6-eac10a696bd7</webElementGuid>
+      <webElementGuid>cbff4e7e-8e3f-4eb3-b9b9-df0eb140a5fb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +99,7 @@
       <name>class</name>
       <type>Main</type>
       <value>row align-items-center gy-3</value>
-      <webElementGuid>781cbc1f-aac7-4a23-a5c3-a160e33a8cc9</webElementGuid>
+      <webElementGuid>9e76476a-2f76-42f2-a0e0-7ed1b4eca01d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -74,7 +136,7 @@
                         
                     
                 </value>
-      <webElementGuid>445099d3-1bf2-46cb-99d9-74b004f0c260</webElementGuid>
+      <webElementGuid>3fafb1fa-22f0-41bf-aa01-829ebe3211e2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -82,7 +144,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-eac1ecfada773e19bfa5855895303e22</value>
-      <webElementGuid>b1a0c268-f0a9-4765-9ed4-faab7eb0b412</webElementGuid>
+      <webElementGuid>e113558b-ea25-45c5-b51b-34ca371495eb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -90,7 +152,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' align-items-center ') and contains(concat(' ', normalize-space(@class), ' '), ' row ')]</value>
-      <webElementGuid>4eb59dbf-d0ab-49d1-8280-580e5e855ea7</webElementGuid>
+      <webElementGuid>ae44f93d-d6a2-4e6d-af00-e60a58339cb5</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -98,7 +160,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' align-items-center ') and contains(concat(' ', normalize-space(@class), ' '), ' row ')]</value>
-      <webElementGuid>b90eb069-4847-4775-88e4-0358213e1f38</webElementGuid>
+      <webElementGuid>7491c106-0438-4af7-a2e9-ddcd5dca5e77</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -164,6 +226,6 @@
                         
                     
                 ')]</value>
-      <webElementGuid>029f9bbd-be1c-4c56-b1e2-9e43b89358ee</webElementGuid>
+      <webElementGuid>dee2b32f-b70a-4b85-a900-b493964671ea</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

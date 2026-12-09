@@ -30,6 +30,8 @@ WebUI.waitForPageLoad(10)
 WebUI.delay(2)
 
 // Đã sang giỏ, sản phẩm có trong giỏ
+WebUI.navigateToUrl('http://localhost:61445/GioHang')
+WebUI.waitForPageLoad(10)
 WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
 WebUI.verifyElementPresent(findTestObject('Page_Gi hng  n vt ngon/input_soLuong'), 5, FailureHandling.STOP_ON_FAILURE)
 

@@ -6,16 +6,16 @@
    <elementGuidId>b4fa6fd7-b8cb-44fc-946b-89ed2bf6e37b</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>#DiaChiGiao</value>
+         <key>BASIC</key>
+         <value>//*[@id = 'DiaChiGiao' and @name = 'DiaChiGiao']</value>
       </entry>
       <entry>
          <key>XPATH</key>
          <value>//*[@id = 'DiaChiGiao']</value>
       </entry>
       <entry>
-         <key>BASIC</key>
-         <value>//*[@id = 'DiaChiGiao' and @name = 'DiaChiGiao']</value>
+         <key>CSS</key>
+         <value>#DiaChiGiao</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>textarea</value>
-      <webElementGuid>ee2b9cda-458b-4618-be85-a50139b56012</webElementGuid>
+      <webElementGuid>d870f461-23b5-479e-bc3a-6aad83e0a192</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -41,7 +41,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control</value>
-      <webElementGuid>149631e3-07b5-43f1-91fb-f84268071881</webElementGuid>
+      <webElementGuid>5530a78e-beb6-4873-b26a-8fd5f69f4620</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,7 +49,7 @@
       <name>cols</name>
       <type>Main</type>
       <value>20</value>
-      <webElementGuid>ffd4e16d-82f3-4e23-ad9d-fba20a1e65f0</webElementGuid>
+      <webElementGuid>abb19c1d-7bfd-4ea8-b9e6-77e72405bb72</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -57,15 +57,15 @@
       <name>data-val</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>1fd02b98-6c13-45b5-8cad-dc82f403a439</webElementGuid>
+      <webElementGuid>901895d6-c88d-4ce2-90d0-d3cce319ab27</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>data-val-length</name>
       <type>Main</type>
-      <value>The field DiaChiGiao must be a string with a maximum length of 255.</value>
-      <webElementGuid>bc54f2e9-50af-474d-955e-e481f6109898</webElementGuid>
+      <value>Địa chỉ giao hàng không được vượt quá 255 ký tự</value>
+      <webElementGuid>0ee7d138-269f-4604-929c-e716cbb9024c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -73,15 +73,15 @@
       <name>data-val-length-max</name>
       <type>Main</type>
       <value>255</value>
-      <webElementGuid>3724af0c-0528-4eab-9b3d-ddbad2d9d28b</webElementGuid>
+      <webElementGuid>1f7e7694-ee23-41b4-8fcd-f1b43f721c61</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>data-val-required</name>
       <type>Main</type>
-      <value>Nhập địa chỉ giao hàng</value>
-      <webElementGuid>06e7ed71-52a0-4eb9-bb48-b8a01ab11025</webElementGuid>
+      <value>Vui lòng nhập địa chỉ giao hàng</value>
+      <webElementGuid>125bcff0-ef1e-4839-8242-afbdd0c86cab</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -89,7 +89,7 @@
       <name>id</name>
       <type>Main</type>
       <value>DiaChiGiao</value>
-      <webElementGuid>ef8ebdcd-92ca-46bd-a8e6-b779362a4752</webElementGuid>
+      <webElementGuid>700c6edd-d0bc-47fb-b2df-f4c5e2c56bda</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -97,7 +97,7 @@
       <name>name</name>
       <type>Main</type>
       <value>DiaChiGiao</value>
-      <webElementGuid>6b37d8dd-c96a-4139-8002-fc68250542c9</webElementGuid>
+      <webElementGuid>9e317c7f-bc3a-4ca8-9bd6-a6a2ee5532ea</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -105,7 +105,7 @@
       <name>rows</name>
       <type>Main</type>
       <value>3</value>
-      <webElementGuid>816a1c0d-fbff-42ef-852c-270a849bc042</webElementGuid>
+      <webElementGuid>3bdba996-9feb-4788-9a5e-5eff5bb9bed8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -113,7 +113,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-c9ddccbf12351db8bc615cb986c5f322</value>
-      <webElementGuid>4bfd8321-9464-401f-9bfa-bda7f6b87168</webElementGuid>
+      <webElementGuid>bee73309-ea3f-4c66-bf4d-a1865254c9f1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -121,7 +121,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@id = 'DiaChiGiao']</value>
-      <webElementGuid>d7c5ed54-8459-44d3-9d43-78d2c103d95e</webElementGuid>
+      <webElementGuid>4ff0d02c-0709-4ec6-b4d6-84f0c741af1c</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -129,7 +129,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@id = 'DiaChiGiao']</value>
-      <webElementGuid>8d871829-315a-40de-9838-2b9574b9a7af</webElementGuid>
+      <webElementGuid>c12c9a08-965c-4fdc-92e1-c79ad19b7282</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -137,6 +137,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//textarea[@id = 'DiaChiGiao' and @name = 'DiaChiGiao']</value>
-      <webElementGuid>e67d396e-aea9-407c-a546-bd05dd3e4195</webElementGuid>
+      <webElementGuid>aaea790f-17f6-4f63-89d5-9799adbe1d69</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

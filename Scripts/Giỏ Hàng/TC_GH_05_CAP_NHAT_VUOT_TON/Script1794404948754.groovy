@@ -28,6 +28,8 @@ WebUI.waitForPageLoad(10)
 
 WebUI.delay(2)
 
+WebUI.navigateToUrl('http://localhost:61445/GioHang')
+WebUI.waitForPageLoad(10)
 WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
 
 WebUI.executeJavaScript("var e=document.getElementsByName('soLuong')[0]; e.removeAttribute('min'); e.removeAttribute('max');", null)

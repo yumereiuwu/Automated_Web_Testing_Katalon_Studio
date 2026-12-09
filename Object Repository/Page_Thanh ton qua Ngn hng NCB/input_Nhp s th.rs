@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Nhp s th</name>
+   <tag></tag>
+   <elementGuidId>c9993915-1a4d-4200-910f-21daa314ed21</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'digits' and @placeholder = 'Nhập số thẻ
+' and @id = 'card_number_mask' and @name = 'card_number_mask']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'card_number_mask']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#card_number_mask</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>879d16c8-a2c0-4e28-af07-38238805b5d8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>digits</value>
+      <webElementGuid>2875de3a-7ebc-40ae-8253-a1da4f9d77e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>input input-label-change input-has-clear</value>
+      <webElementGuid>3c8a6eaf-7e26-4c8b-908e-55a1d42a6643</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Nhập số thẻ
+</value>
+      <webElementGuid>e7dc0c15-fd1d-4667-9695-a2e8469611ef</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>maxlength</name>
+      <type>Main</type>
+      <value>19</value>
+      <webElementGuid>cc041ca3-a1c0-48c1-8e91-a0d3389f9b1f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>minlength</name>
+      <type>Main</type>
+      <value>14</value>
+      <webElementGuid>2b01584b-630c-497d-baab-2a54a86caeb0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>card_number_mask</value>
+      <webElementGuid>0809b167-426c-405e-99dd-61441c21b6d7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>card_number_mask</value>
+      <webElementGuid>0a2681db-61d0-4373-a3f6-a619041e4c73</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>autocorrect</name>
+      <type>Main</type>
+      <value>off</value>
+      <webElementGuid>410eb8e7-770f-4f92-82ef-a8d7a81140c4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>required</name>
+      <type>Main</type>
+      <value>required</value>
+      <webElementGuid>630f6975-8fb8-4c54-8abb-5cc40dc9647c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>inputmode</name>
+      <type>Main</type>
+      <value>numeric</value>
+      <webElementGuid>eae7f2b7-5187-4d3a-a896-fa00f42fa2f3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-parsley-bincode</name>
+      <type>Main</type>
+      <value>970419</value>
+      <webElementGuid>8c16cb6a-2bc2-418c-87a7-fc8efe56e765</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-parsley-required-message</name>
+      <type>Main</type>
+      <value>Quý khách vui lòng nhập Số thẻ</value>
+      <webElementGuid>254f7fa0-5f23-4984-9483-77e815b187e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-parsley-length-message</name>
+      <type>Main</type>
+      <value>Số thẻ không hợp lệ</value>
+      <webElementGuid>f37426df-2218-4d28-bcce-2dabaa0f2112</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-parsley-bincode-message</name>
+      <type>Main</type>
+      <value>Thông tin số thẻ chưa hợp lệ, quý khách vui lòng kiểm tra lại</value>
+      <webElementGuid>d7c1e994-eb56-40c3-8758-119eaf338da0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-parsley-errors-container</name>
+      <type>Main</type>
+      <value>#err-card</value>
+      <webElementGuid>eada4853-9d05-4e78-a8ba-d1c6e39feeb3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-1080ffd1c1bc3e2b9e7511fe3b25987f</value>
+      <webElementGuid>15bda0f2-9e28-43e0-89db-beaa71d07760</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'card_number_mask']</value>
+      <webElementGuid>8e5ba595-3f62-4163-a099-537bb76e07c8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'card_number_mask']</value>
+      <webElementGuid>5ef86219-3220-4e51-8e90-5a2b03e8b729</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'digits' and @placeholder = 'Nhập số thẻ
+' and @id = 'card_number_mask' and @name = 'card_number_mask']</value>
+      <webElementGuid>4c906eaf-2fd0-47e6-8aac-a3715b65bfa2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

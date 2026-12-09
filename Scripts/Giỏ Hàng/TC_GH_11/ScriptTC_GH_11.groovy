@@ -13,5 +13,7 @@ import org.openqa.selenium.Keys as Keys
 CustomKeywords.'vn.doanvat.WebHelpers.openAndGo'('/GioHang/Them?id=27&sl=2')
 WebUI.navigateToUrl(GlobalVariable.baseUrl + '/GioHang/Them?id=27&sl=1')
 WebUI.waitForPageLoad(10)
+WebUI.navigateToUrl(GlobalVariable.baseUrl + '/GioHang')
+WebUI.waitForPageLoad(10)
 WebUI.verifyElementAttributeValue(findTestObject('Page_Gi hng  n vt ngon/input_soLuong'), 'value', '3', 5, FailureHandling.STOP_ON_FAILURE)
 WebUI.verifyTextPresent('120.000', false, FailureHandling.STOP_ON_FAILURE)

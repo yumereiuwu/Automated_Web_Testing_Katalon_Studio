@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Bấm Mua ngay với số lượng hợp lệ -> chuyển thẳng vào trang thanh toán (/DonHang/DatHang)</description>
+   <name>TC_DH_27_MUA_NGAY_CHUYEN_THANG_THANH_TOAN</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>a1b2c3d4-2727-4a1b-9c2d-000000000027</testCaseGuid>
+</TestCaseEntity>

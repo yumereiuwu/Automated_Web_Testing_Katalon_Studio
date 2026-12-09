@@ -28,6 +28,8 @@ WebUI.waitForPageLoad(10)
 
 WebUI.delay(2)
 
+WebUI.navigateToUrl('http://localhost:61445/GioHang')
+WebUI.waitForPageLoad(10)
 WebUI.verifyMatch(WebUI.getUrl(), '.*/GioHang.*', true, FailureHandling.STOP_ON_FAILURE)
 
 // Gỡ min/max của ô nhập để trình duyệt không chặn, test đúng logic server

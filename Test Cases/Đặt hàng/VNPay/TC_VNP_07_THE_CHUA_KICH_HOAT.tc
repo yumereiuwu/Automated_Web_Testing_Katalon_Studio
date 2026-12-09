@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>VNPay Sandbox thẻ NCB chưa kích hoạt (9704192181368742)</description>
+   <name>TC_VNP_07_THE_CHUA_KICH_HOAT</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>b1b2c3d4-0007-4a1b-9c2d-000000000007</testCaseGuid>
+</TestCaseEntity>

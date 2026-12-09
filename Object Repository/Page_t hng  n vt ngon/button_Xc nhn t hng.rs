@@ -6,16 +6,16 @@
    <elementGuidId>f12e1c09-9430-4437-bd53-191a2b9bb384</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>.btn</value>
+         <key>BASIC</key>
+         <value>//*[@type = 'submit' and (text() = 'Xác nhận đặt hàng' or . = 'Xác nhận đặt hàng')]</value>
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//button[@type='submit' and normalize-space()='Xác nhận đặt hàng']</value>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn ')]</value>
       </entry>
       <entry>
-         <key>BASIC</key>
-         <value>//*[@type = 'submit' and (text() = 'Xác nhận đặt hàng' or . = 'Xác nhận đặt hàng')]</value>
+         <key>CSS</key>
+         <value>.btn</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>d8e5caef-57d1-46e3-9a7b-a8d25b2d5ddf</webElementGuid>
+      <webElementGuid>6d535395-916b-41ef-b15c-b33d0d29ab9a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -41,7 +41,7 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>da2a1591-87ae-4a0c-a0af-5f2f67932765</webElementGuid>
+      <webElementGuid>012c8bad-2b07-4fb4-b31c-e502fc1de7f8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,7 +49,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-danger px-4 py-2 fw-semibold</value>
-      <webElementGuid>227da32b-00bf-4a15-8c81-37aa6c743863</webElementGuid>
+      <webElementGuid>2d232cc7-582b-466b-a58b-fee3f1c42bce</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -57,7 +57,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Xác nhận đặt hàng</value>
-      <webElementGuid>f082e62d-48a8-4a8f-9ce0-111d708f6908</webElementGuid>
+      <webElementGuid>9f2b5b06-42b2-4dbd-98d0-844176f7f927</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-5889e8f4ab8798d244ecbbc51aa6e324</value>
-      <webElementGuid>6f46c0ae-cd18-49f4-91ed-7cb34829f1cf</webElementGuid>
+      <webElementGuid>0df0663e-3f45-424b-a5a6-051d440bf977</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn ')]</value>
-      <webElementGuid>95a7d2c3-5983-4f07-a116-fed9f6a86fc4</webElementGuid>
+      <webElementGuid>d71563c8-730b-48c9-9fc8-a61487d5e616</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -81,7 +81,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn ')]</value>
-      <webElementGuid>0bbaeafd-3b36-4165-a108-cf0fdf0cb249</webElementGuid>
+      <webElementGuid>c2dd7f14-9c15-42a1-8e0c-2da6ea1cec5f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -89,6 +89,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'submit' and (text() = 'Xác nhận đặt hàng' or . = 'Xác nhận đặt hàng')]</value>
-      <webElementGuid>6f68d738-e88f-47d6-9257-be5ee9ace39d</webElementGuid>
+      <webElementGuid>9e289f30-e49e-4265-8477-68f067d76a4e</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

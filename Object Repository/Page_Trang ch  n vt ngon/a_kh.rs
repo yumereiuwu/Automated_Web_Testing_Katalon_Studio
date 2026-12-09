@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_kh</name>
+   <tag></tag>
+   <elementGuidId>fea117be-5cbf-4bd7-8b0d-ca6c3d78435b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-bs-popper = 'static']//*[(name() = 'li') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-item ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[data-bs-popper=&quot;static&quot;] li:nth-child(2) .dropdown-item</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>d2204702-64ec-4615-9c73-4e9fdc49b1dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dropdown-item</value>
+      <webElementGuid>4f0fb3ba-89e5-412b-b87e-b938760ecd09</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/SanPham?dm=%C4%90%E1%BB%93%20kh%C3%B4</value>
+      <webElementGuid>8d703db8-1340-4046-95d6-c9ef3e3b05e8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Đồ khô</value>
+      <webElementGuid>30c06234-2335-4ed3-af2c-78397cb2b3b5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e921a59a83cf0577e3b59829ae7c31ca</value>
+      <webElementGuid>1969642d-2412-4dc4-afd6-968334f2f03d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-bs-popper = 'static']//*[(name() = 'li') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-item ')]</value>
+      <webElementGuid>f37ffb1e-09c5-41c8-8ea2-00286109ac87</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-bs-popper = 'static']//*[(name() = 'li') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' dropdown-item ')]</value>
+      <webElementGuid>efa3f229-b7e4-4cb4-97d5-e859251fe30d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/SanPham?dm=%C4%90%E1%BB%93%20kh%C3%B4' and (text() = 'Đồ khô' or . = 'Đồ khô')]</value>
+      <webElementGuid>0790dcb1-c3e1-4ab3-9563-0864d4d4d6a4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

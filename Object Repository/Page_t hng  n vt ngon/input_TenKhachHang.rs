@@ -6,16 +6,16 @@
    <elementGuidId>59d0b330-6df4-4ffc-8f82-1ec84c3981c5</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>#TenKhachHang</value>
+         <key>BASIC</key>
+         <value>//*[@id = 'TenKhachHang' and @name = 'TenKhachHang' and @type = 'text']</value>
       </entry>
       <entry>
          <key>XPATH</key>
          <value>//*[@id = 'TenKhachHang']</value>
       </entry>
       <entry>
-         <key>BASIC</key>
-         <value>//*[@id = 'TenKhachHang' and @name = 'TenKhachHang' and @type = 'text']</value>
+         <key>CSS</key>
+         <value>#TenKhachHang</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>a86e4c62-8e1d-48d5-9495-5972b4a3c640</webElementGuid>
+      <webElementGuid>0d7ca70e-71a8-4b2f-8c84-1e86f83271eb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -41,7 +41,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control</value>
-      <webElementGuid>d328bb6f-3708-4ad3-bb84-65d38f3c3535</webElementGuid>
+      <webElementGuid>eb4dae42-a6b1-4a13-8306-7c61a04526ae</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,15 +49,15 @@
       <name>data-val</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>3d10d0ac-9b5f-4769-a74d-bb92b1c0263f</webElementGuid>
+      <webElementGuid>22dab6ed-54ce-493e-aba9-02ddd695d943</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>data-val-length</name>
       <type>Main</type>
-      <value>The field TenKhachHang must be a string with a maximum length of 100.</value>
-      <webElementGuid>b7350dea-7ca5-4879-b848-0bac0500dd1a</webElementGuid>
+      <value>Họ tên không được vượt quá 100 ký tự</value>
+      <webElementGuid>3972f25e-9152-41b4-9726-02e664fd3003</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>data-val-length-max</name>
       <type>Main</type>
       <value>100</value>
-      <webElementGuid>802e3bc4-a0f5-41ef-bb53-2b6b54b5bef2</webElementGuid>
+      <webElementGuid>8b531cd3-d75b-4506-9153-7b764ce7ffbd</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -73,7 +73,7 @@
       <name>id</name>
       <type>Main</type>
       <value>TenKhachHang</value>
-      <webElementGuid>1b73e958-2ce5-4989-9472-aae0e6562f86</webElementGuid>
+      <webElementGuid>50fb14a4-7d65-46b7-8526-22ecfd197bdf</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -81,7 +81,7 @@
       <name>name</name>
       <type>Main</type>
       <value>TenKhachHang</value>
-      <webElementGuid>e25b0f90-9ee4-4147-bfb0-1a73305f0279</webElementGuid>
+      <webElementGuid>1badc7a8-d342-4bb4-afac-706f25ab0fa1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -89,7 +89,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>64d7f0e8-294e-474f-8f3b-f007c39370e5</webElementGuid>
+      <webElementGuid>e8212deb-d328-4622-8793-7cd58584238a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-e890bd5d7e9cae23f30d4baca392590b</value>
-      <webElementGuid>aac9b8cf-0d60-46bb-84ea-2cc1074518b1</webElementGuid>
+      <webElementGuid>81ebc5dd-6649-4ffa-859f-dc2c3451d676</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -105,7 +105,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@id = 'TenKhachHang']</value>
-      <webElementGuid>49698925-833a-4473-a0eb-2703ed57128e</webElementGuid>
+      <webElementGuid>b1d1b010-ab91-4765-aeeb-f0d3e89d22d4</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -113,7 +113,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@id = 'TenKhachHang']</value>
-      <webElementGuid>3a023272-9169-4718-8c5a-0a398745a61b</webElementGuid>
+      <webElementGuid>7e542b51-27d2-400d-9c2d-4f6edf156b7b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -121,6 +121,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@id = 'TenKhachHang' and @name = 'TenKhachHang' and @type = 'text']</value>
-      <webElementGuid>ef07532e-95d5-46f9-986a-1e445d1bf05d</webElementGuid>
+      <webElementGuid>494444da-c043-4ad6-8094-2c0784e79f25</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
