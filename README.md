@@ -1,4 +1,4 @@
-# Kiểm thử tự động website “Ăn vặt ngon” bằng Katalon Studio
+# Kiểm thử tự động website “đồ ăn vặt ” bằng Katalon Studio
 
 README này tổng hợp nội dung chính của báo cáo thực hành chuyên ngành, phiên bản Chương 1–5, đồng thời liên kết đến các gói testcase theo thành viên. Số liệu kết quả chạy được ghi theo lần chạy chính thức ngày 10/12/2026 trong báo cáo; đây là kết quả của lần chạy đó, không phải cam kết trạng thái hiện tại của website.
 
