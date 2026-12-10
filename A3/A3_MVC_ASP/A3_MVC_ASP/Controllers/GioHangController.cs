@@ -14,8 +14,8 @@ namespace A3_MVC_ASP.Controllers
             return View(gio);
         }
 
-        /// <summary>Thêm sản phẩm vào giỏ (query: id, sl).</summary>
-        public ActionResult Them(int? id, int? sl)
+        /// <summary>Thêm sản phẩm vào giỏ (query: id, sl, muaNgay).</summary>
+        public ActionResult Them(int? id, int? sl, bool muaNgay = false)
         {
             if (id == null)
                 return RedirectToAction("Index", "SanPham");
@@ -45,7 +45,7 @@ namespace A3_MVC_ASP.Controllers
                     var slMoi = line.SoLuong + soLuong;
                     if (slMoi > sp.SoLuongTon)
                     {
-                        TempData["Msg"] = "Số lượng trong giỏ vượt tồn kho.";
+                        TempData["Msg"] = "Số lượng trong giỏ vượt tồn kho (tồn: " + sp.SoLuongTon + ").";
                         return RedirectToAction("ChiTiet", "SanPham", new { id });
                     }
                     line.SoLuong = slMoi;
@@ -64,9 +64,14 @@ namespace A3_MVC_ASP.Controllers
                     });
                 }
                 GioHangSessionHelper.Ghi(Session, gio);
+
+                if (muaNgay)
+                    return RedirectToAction("DatHang", "DonHang");
+
+                TempData["Msg"] = "Đã thêm " + soLuong + " " + sp.TenSanPham + " vào giỏ hàng thành công!";
             }
 
-            return RedirectToAction("Index");
+            return RedirectToAction("ChiTiet", "SanPham", new { id });
         }
 
         [HttpPost]

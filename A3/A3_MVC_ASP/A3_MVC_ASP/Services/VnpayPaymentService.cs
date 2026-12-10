@@ -12,7 +12,8 @@ namespace A3_MVC_ASP.Services
     {
         public static string TmnCode => (ConfigurationManager.AppSettings["Vnpay:TMN_CODE"] ?? "").Trim();
         public static string HashSecret => (ConfigurationManager.AppSettings["Vnpay:HASH_SECRET"] ?? "").Trim();
-        public static string UrlPay => (ConfigurationManager.AppSettings["Vnpay:URL_PAY"] ?? "https://sandbox.vnpayment.vn/paymentv2/vpcpay.html").Trim();
+        public static string UrlPay => (ConfigurationManager.AppSettings["Vnpay:URL_PAY"] ?? "https://sandbox.vnpaytest.vn/paymentv2/vpcpay.html").Trim();
+        public static string ReturnBaseUrl => (ConfigurationManager.AppSettings["Vnpay:RETURN_BASE_URL"] ?? "").Trim();
         public static string ReturnPath => (ConfigurationManager.AppSettings["Vnpay:RETURN_PATH"] ?? "/Vnpay/Return").Trim();
         public static string BankCode => (ConfigurationManager.AppSettings["Vnpay:BANK_CODE"] ?? "").Trim();
 
@@ -70,7 +71,8 @@ namespace A3_MVC_ASP.Services
 
             if (req == null) throw new ArgumentNullException(nameof(req));
             var amount = (req.AmountVnd * 100).ToString();
-            var createDate = (req.CreateDate == default(DateTime) ? DateTime.Now : req.CreateDate).ToString("yyyyMMddHHmmss");
+            var createDate = (req.CreateDate == default(DateTime) ? DateTime.UtcNow.AddHours(7) : req.CreateDate).ToString("yyyyMMddHHmmss");
+            var effectiveBaseUrl = !string.IsNullOrWhiteSpace(ReturnBaseUrl) ? ReturnBaseUrl : (req.BaseUrl ?? "");
 
             var vnpRaw = new Dictionary<string, string>(StringComparer.Ordinal)
             {
@@ -82,7 +84,7 @@ namespace A3_MVC_ASP.Services
                 ["vnp_Locale"] = "vn",
                 ["vnp_OrderInfo"] = req.OrderInfo ?? "",
                 ["vnp_OrderType"] = "other",
-                ["vnp_ReturnUrl"] = (req.BaseUrl ?? "").TrimEnd('/') + ReturnPath,
+                ["vnp_ReturnUrl"] = effectiveBaseUrl.TrimEnd('/') + ReturnPath,
                 ["vnp_TmnCode"] = TmnCode,
                 ["vnp_TxnRef"] = req.TxnRef ?? "",
                 ["vnp_Version"] = "2.1.0"
@@ -105,7 +107,6 @@ namespace A3_MVC_ASP.Services
                 System.IO.File.WriteAllText(TempFile,
                     "=== CREATE ===\n" +
                     "HashSecret.Length: " + HashSecret.Length + "\n" +
-                    "HashSecret: [" + HashSecret + "]\n" +
                     "TmnCode: [" + TmnCode + "]\n\n" +
                     "SignData (sortObject/encoded):\n" + signData + "\n\n" +
                     "SecureHash (" + secureHash.Length + " chars):\n" + secureHash + "\n\n" +

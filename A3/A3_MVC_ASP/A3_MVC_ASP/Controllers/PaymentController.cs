@@ -23,6 +23,10 @@ namespace A3_MVC_ASP.Controllers
                 if (!string.Equals(dh.HinhThucThanhToan, "MoMo", StringComparison.OrdinalIgnoreCase))
                     return RedirectToAction("HoanTat", "DonHang", new { id });
 
+                var mockMode = string.Equals(ConfigurationManager.AppSettings["Momo:MockMode"], "true", StringComparison.OrdinalIgnoreCase);
+                if (mockMode)
+                    return RedirectToAction("MomoMock", new { id });
+
                 var baseUrl = Request.Url?.GetLeftPart(UriPartial.Authority) ?? "";
                 var returnUrl = baseUrl + Url.Action("MomoReturn", "Payment", new { id });
                 var notifyUrl = baseUrl + Url.Action("MomoIpn", "Payment");
@@ -44,6 +48,24 @@ namespace A3_MVC_ASP.Controllers
                     TempData["Msg"] = "Không tạo được thanh toán MoMo: " + ex.Message;
                     return RedirectToAction("HoanTat", "DonHang", new { id });
                 }
+            }
+        }
+
+        // GET: /Payment/MomoMock?id=123
+        public ActionResult MomoMock(int id)
+        {
+            using (var db = new DoAnVatA3Context())
+            {
+                var dh = db.DonHangs.FirstOrDefault(x => x.MaDonHang == id);
+                if (dh == null) return HttpNotFound();
+
+                if (!string.Equals(dh.HinhThucThanhToan, "MoMo", StringComparison.OrdinalIgnoreCase)
+                    || string.Equals(dh.TrangThaiThanhToan, "DaThanhToan", StringComparison.OrdinalIgnoreCase))
+                {
+                    return RedirectToAction("HoanTat", "DonHang", new { id });
+                }
+
+                return View(dh);
             }
         }
 

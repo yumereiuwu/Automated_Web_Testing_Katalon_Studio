@@ -15,6 +15,13 @@
 }
 
 <div class="container body-content-page">
+    @if (TempData["Msg"] != null)
+    {
+        <div class="alert alert-warning alert-dismissible fade show mb-3" role="alert">
+            <i class="bi bi-exclamation-triangle-fill me-2"></i>@TempData["Msg"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
     <div class="shop-head">
         <div class="shop-breadcrumb">
             <a href="@Url.Action("Index", "Home")">TRANG CHỦ</a>
@@ -81,7 +88,7 @@
                         var giaGoc = item.GiaBan;
                         var giaSauGiam = giaGoc * (100 - item.PhanTramGiam) / 100;
                         var giaHienThi = item.PhanTramGiam > 0 ? giaSauGiam : giaGoc;
-                        <div class="col-12 col-md-6 col-xl-4" data-product-item="1" data-sort-price="@giaHienThi.ToString(CultureInfo.InvariantCulture)" data-sort-name="@item.TenSanPham.ToLowerInvariant()" data-sort-id="@item.MaSanPham">
+                        <div class="col-6 col-md-6 col-xl-4" data-product-item="1" data-sort-price="@giaHienThi.ToString(CultureInfo.InvariantCulture)" data-sort-name="@item.TenSanPham.ToLowerInvariant()" data-sort-id="@item.MaSanPham">
                             <a href="@Url.Action("ChiTiet", "SanPham", new { id = item.MaSanPham })"
                                class="shop-product-card"
                                data-price="@giaHienThi.ToString(CultureInfo.InvariantCulture)">

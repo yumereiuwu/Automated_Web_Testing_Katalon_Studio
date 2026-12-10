@@ -162,6 +162,7 @@ namespace A3_MVC_ASP.Controllers
                     db.SaveChanges();
 
                     tx.Commit();
+                    Session["LastOrderId"] = maDh;
                     // Nếu MoMo: chuyển qua cổng thanh toán; trạng thái đơn sẽ được IPN cập nhật.
                     if (string.Equals(dh.HinhThucThanhToan, "MoMo", StringComparison.OrdinalIgnoreCase))
                     {
@@ -193,6 +194,17 @@ namespace A3_MVC_ASP.Controllers
             {
                 var dh = db.DonHangs.FirstOrDefault(x => x.MaDonHang == id);
                 if (dh == null) return HttpNotFound();
+
+                var curUserId = Session["MaNguoiDung"] as int?;
+                var isAdmin = string.Equals(Session["VaiTro"] as string, "QuanTri", StringComparison.OrdinalIgnoreCase);
+                var lastOrderId = Session["LastOrderId"] as int?;
+                var isOwner = curUserId.HasValue && dh.MaNguoiDung.HasValue && curUserId.Value == dh.MaNguoiDung.Value;
+                var isJustPlaced = lastOrderId.HasValue && lastOrderId.Value == dh.MaDonHang;
+                if (!isAdmin && !isOwner && !isJustPlaced)
+                {
+                    return RedirectToAction("Login", "Account");
+                }
+
                 var pay = db.ThanhToans.Where(x => x.MaDonHang == id).OrderByDescending(x => x.NgayThanhToan).FirstOrDefault();
                 ViewBag.ThanhToan = pay;
                 return View(dh);

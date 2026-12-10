@@ -1,0 +1,280 @@
+/*
+ * mobile.css — Responsive bổ sung cho màn hình dưới 768px (điện thoại)
+ * Toàn bộ quy tắc được bọc trong @media (max-width: 767.98px) để giữ nguyên 100% giao diện máy tính (>= 768px).
+ */
+
+@media (max-width: 767.98px) {
+    /* ===== 1. Chống tràn ngang toàn trang ===== */
+    html,
+    body {
+        overflow-x: hidden;
+        max-width: 100%;
+    }
+
+    .body-wrap,
+    .body-content-page,
+    .admin-main,
+    .admin-page {
+        overflow-x: hidden;
+        max-width: 100%;
+    }
+
+    img,
+    video,
+    iframe {
+        max-width: 100%;
+    }
+
+    /* ===== 2. Header, tìm kiếm & menu thu gọn ===== */
+    .snack-topbar {
+        padding: 0.35rem 0;
+        font-size: 0.8rem;
+    }
+
+    .snack-mid-header {
+        padding: 0.75rem 0;
+    }
+
+    .snack-logo {
+        justify-content: center;
+    }
+
+    .snack-logo-mark {
+        width: 44px;
+        height: 44px;
+    }
+
+    .snack-logo-text {
+        font-size: 1.15rem;
+    }
+
+    .snack-search {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .snack-search input {
+        font-size: 16px;
+        min-height: 44px;
+    }
+
+    .snack-search button {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .snack-header-actions {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        text-align: left;
+    }
+
+    .snack-header-actions > .text-end {
+        text-align: left !important;
+    }
+
+    .snack-cart-mini {
+        min-height: 44px;
+        padding: 0.4rem 0.75rem;
+    }
+
+    .snack-main-nav .navbar-toggler {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .snack-main-nav .nav-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.15rem;
+    }
+
+    .snack-main-nav .nav-link {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        padding: 0.55rem 0.75rem;
+    }
+
+    .snack-main-nav .dropdown-menu {
+        width: 100%;
+        position: static;
+    }
+
+    .snack-main-nav .dropdown-item {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+
+    /* ===== 3. Lưới sản phẩm 2 cột trên điện thoại ===== */
+    .home-section-block .row > [class*="col-12"],
+    .col-lg-9 > .row > [data-product-item="1"] {
+        flex: 0 0 auto;
+        width: 50%;
+    }
+
+    .home-product-card,
+    .shop-product-card {
+        height: 100%;
+    }
+
+    .home-product-thumb img,
+    .shop-product-thumb img {
+        max-width: 100%;
+        height: auto;
+        max-height: 150px;
+        object-fit: contain;
+    }
+
+    .home-product-body h3,
+    .shop-product-info h4 {
+        font-size: 0.92rem;
+        line-height: 1.35;
+    }
+
+    .shop-head {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+    }
+
+    .shop-toolbar {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        justify-content: space-between;
+    }
+
+    #shopSortSelect {
+        width: 100%;
+        min-height: 44px;
+        font-size: 16px;
+    }
+
+    /* ===== 4. Trang chi tiết sản phẩm ===== */
+    .product-detail-page .product-detail-layout {
+        flex-direction: column;
+    }
+
+    .product-detail-page .product-detail-image-card {
+        max-width: 100%;
+    }
+
+    .product-detail-page img.product-detail-image {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+
+    .product-detail-page .product-detail-buy-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .product-detail-page .product-detail-qty {
+        width: 100%;
+        min-height: 44px;
+        font-size: 16px;
+    }
+
+    .product-detail-page .product-detail-buy-btn {
+        width: 100%;
+        min-height: 44px;
+        margin-top: 0.25rem;
+    }
+
+    /* ===== 5. Giỏ hàng, đơn hàng & bảng dữ liệu cuộn ngang ===== */
+    .table-responsive,
+    .cart-table-wrap {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        max-width: 100%;
+    }
+
+    .body-content-page table:not(.table-no-scroll),
+    .admin-page table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .cart-table td form {
+        min-width: 150px;
+    }
+
+    .cart-table-wrap + p + .d-flex .btn {
+        width: 100%;
+    }
+
+    /* ===== 6. Form (Đăng nhập, Đăng ký, Thanh toán, Liên hệ) ===== */
+    input.form-control,
+    select.form-select,
+    textarea.form-control {
+        width: 100%;
+        font-size: 16px !important;
+        min-height: 44px;
+    }
+
+    textarea.form-control {
+        min-height: 96px;
+    }
+
+    /* ===== 7. Vùng bấm tối thiểu 44px cho nút & liên kết chính ===== */
+    .btn:not(.btn-sm):not(.btn-close) {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .snack-footer-links a,
+    .shop-categories a {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+
+    /* ===== 8. Khu vực Admin ===== */
+    .admin-topbar {
+        padding: 0.5rem 0.75rem;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+    }
+
+    .admin-topbar-toggle,
+    .admin-topbar-icon-btn {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .admin-topbar-user {
+        gap: 0.4rem;
+        flex-wrap: wrap;
+    }
+
+    .admin-page {
+        padding: 0.85rem;
+    }
+
+    .admin-page-head {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.35rem;
+    }
+
+    .admin-page-title {
+        font-size: 1.25rem;
+    }
+}
+
+/* Màn hình rất nhỏ (< 400px): lưới sản phẩm chuyển về 1 cột */
+@media (max-width: 399.98px) {
+    .home-section-block .row > [class*="col-12"],
+    .col-lg-9 > .row > [data-product-item="1"] {
+        width: 50%;
+    }
+}

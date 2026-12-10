@@ -1,0 +1,112 @@
+@model A3_MVC_ASP.Models.DonHang
+@{
+    ViewBag.Title = "Thanh toán qua Ví MoMo";
+    var maDon = Model.MaDon ?? ("DH" + Model.MaDonHang);
+    var returnUrl = Url.Action("MomoReturn", "Payment", new { id = Model.MaDonHang }, Request.Url?.Scheme);
+}
+<div class="container body-content-page py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-9">
+            <div class="card shadow border-0" style="border-radius: 16px; overflow: hidden;">
+                <div class="card-header text-white d-flex align-items-center justify-content-between px-4 py-3" style="background-color: #a50064;">
+                    <div class="d-flex align-items-center gap-2">
+                        <span class="badge bg-white text-dark fw-bold px-2 py-1" style="color: #a50064 !important;">MoMo</span>
+                        <span class="fw-bold fs-5">Cổng thanh toán MoMo</span>
+                    </div>
+                    <span class="badge bg-light text-dark">Môi trường Demo</span>
+                </div>
+
+                <div class="card-body p-4 p-md-5">
+                    <div class="row g-4 align-items-center">
+                        <!-- Cột trái: Thông tin đơn hàng & đếm ngược -->
+                        <div class="col-md-5 border-end-md">
+                            <div class="mb-3">
+                                <div class="text-muted small">Nhà cung cấp</div>
+                                <div class="fw-bold fs-6">Đồ Ăn Vặt A3</div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="text-muted small">Mã đơn hàng</div>
+                                <div class="fw-bold fs-6">@maDon</div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="text-muted small">Mô tả</div>
+                                <div>Thanh toán đơn hàng @maDon</div>
+                            </div>
+                            <div class="mb-4">
+                                <div class="text-muted small">Số tiền</div>
+                                <div class="fw-bold fs-2" style="color: #a50064;">@Model.TongThanhToan.ToString("N0") đ</div>
+                            </div>
+
+                            <div class="p-3 rounded-3 text-center" style="background-color: #fdf2f7; border: 1px solid #f5c2dc;">
+                                <div class="small text-muted mb-1">Đơn hàng hết hạn sau</div>
+                                <div id="momoCountdown" class="fw-bold fs-4" style="color: #a50064;">10:00</div>
+                            </div>
+                        </div>
+
+                        <!-- Cột phải: Quét mã QR -->
+                        <div class="col-md-7 text-center">
+                            <h5 class="fw-bold mb-3" style="color: #a50064;">Quét mã QR để thanh toán</h5>
+
+                            <div class="d-inline-block p-3 bg-white rounded-4 shadow-sm mb-3" style="border: 3px solid #a50064;">
+                                <div id="momoQrBox" class="d-flex align-items-center justify-content-center" style="width: 220px; height: 220px;"></div>
+                            </div>
+
+                            <div class="small text-muted mb-3">
+                                <div>1. Mở <strong>Ứng dụng MoMo</strong> hoặc Camera trên điện thoại</div>
+                                <div>2. Chọn <strong>Quét mã</strong> và hướng camera vào mã QR bên trên</div>
+                                <div class="text-secondary mt-1">(Khi chạy trên localhost, bấm nút bên dưới để giả lập quét QR thành công)</div>
+                            </div>
+
+                            <div class="d-grid gap-2 col-sm-9 mx-auto">
+                                <a href="@Url.Action("MomoReturn", "Payment", new { id = Model.MaDonHang })"
+                                   class="btn btn-lg text-white fw-bold"
+                                   style="background-color: #a50064;">
+                                    Xác nhận đã quét QR &amp; Thanh toán
+                                </a>
+                                <a href="@Url.Action("HoanTat", "DonHang", new { id = Model.MaDonHang })"
+                                   class="btn btn-outline-secondary">
+                                    Hủy / Quay lại đơn hàng
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+<script>
+    (function () {
+        var qrBox = document.getElementById("momoQrBox");
+        var qrText = "@Html.Raw(HttpUtility.JavaScriptStringEncode(returnUrl ?? ("MOMO_DEMO:" + maDon)))";
+
+        if (typeof QRCode !== "undefined") {
+            new QRCode(qrBox, {
+                text: qrText,
+                width: 220,
+                height: 220,
+                colorDark: "#a50064",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.M
+            });
+        } else {
+            qrBox.innerHTML = '<div class="text-muted small p-3">Không tải được thư viện QR.<br/>Vui lòng bấm nút xác nhận bên dưới.</div>';
+        }
+
+        var seconds = 600;
+        var el = document.getElementById("momoCountdown");
+        var timer = setInterval(function () {
+            seconds--;
+            if (seconds <= 0) {
+                clearInterval(timer);
+                el.textContent = "00:00";
+                return;
+            }
+            var m = Math.floor(seconds / 60);
+            var s = seconds % 60;
+            el.textContent = (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
+        }, 1000);
+    })();
+</script>

@@ -11,7 +11,45 @@
 <div class="container body-content-page">
     <h2 class="fw-bold mb-3" style="color: #9a1830;">Đặt hàng &amp; thanh toán</h2>
     <p class="text-muted mb-4">Vui lòng kiểm tra thông tin người nhận và đơn hàng trước khi xác nhận để đảm bảo xử lý chính xác.</p>
-    @Html.ValidationSummary(true, "", new { @class = "alert alert-danger py-2" })
+    @if (!ViewData.ModelState.IsValid)
+    {
+        <div class="alert alert-danger alert-dismissible fade show mb-4" role="alert" id="thongBaoLoiDatHang">
+            <div class="d-flex align-items-center">
+                <i class="bi bi-exclamation-octagon-fill fs-5 me-2"></i>
+                <strong>Thông tin đặt hàng chưa hợp lệ:</strong>
+            </div>
+            <ul class="mb-0 mt-2 ps-3">
+                @foreach (var ms in ViewData.ModelState.Values)
+                {
+                    foreach (var err in ms.Errors)
+                    {
+                        var msg = err.ErrorMessage ?? "";
+                        if (msg.Contains("GhiChu") || msg.Contains("maximum length of 500"))
+                        {
+                            msg = "Ghi chú không được vượt quá 500 ký tự";
+                        }
+                        else if (msg.Contains("TenKhachHang"))
+                        {
+                            msg = "Họ tên không được vượt quá 100 ký tự";
+                        }
+                        else if (msg.Contains("SoDienThoai"))
+                        {
+                            msg = "Số điện thoại không được vượt quá 15 ký tự";
+                        }
+                        else if (msg.Contains("DiaChiGiao") && msg.Contains("maximum length"))
+                        {
+                            msg = "Địa chỉ giao hàng không được vượt quá 255 ký tự";
+                        }
+                        if (!string.IsNullOrWhiteSpace(msg))
+                        {
+                            <li>@msg</li>
+                        }
+                    }
+                }
+            </ul>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
 
     @using (Html.BeginForm("DatHang", "DonHang", FormMethod.Post))
     {
@@ -23,10 +61,12 @@
                     <div class="mb-3">
                         <label class="form-label fw-semibold">Họ tên người nhận</label>
                         @Html.TextBoxFor(m => m.TenKhachHang, new { @class = "form-control" })
+                        @Html.ValidationMessageFor(m => m.TenKhachHang, "", new { @class = "text-danger small" })
                     </div>
                     <div class="mb-3">
                         <label class="form-label fw-semibold">Điện thoại</label>
                         @Html.TextBoxFor(m => m.SoDienThoai, new { @class = "form-control" })
+                        @Html.ValidationMessageFor(m => m.SoDienThoai, "", new { @class = "text-danger small" })
                     </div>
                     <div class="mb-3">
                         <label class="form-label fw-semibold">Địa chỉ giao hàng <span class="text-danger">*</span></label>
@@ -54,8 +94,17 @@
                         }, "Value", "Text"), new { @class = "form-select" })
                     </div>
                     <div class="mb-3">
-                        <label class="form-label fw-semibold">Ghi chú</label>
-                        @Html.TextAreaFor(m => m.GhiChu, new { @class = "form-control", rows = 2 })
+                        <div class="d-flex justify-content-between align-items-center">
+                            <label class="form-label fw-semibold mb-1">Ghi chú</label>
+                            <span id="demGhiChu" class="small text-muted">0/500 ký tự</span>
+                        </div>
+                        @Html.TextAreaFor(m => m.GhiChu, new { @class = "form-control", rows = 2, id = "oGhiChu", placeholder = "Ghi chú đơn hàng (tối đa 500 ký tự)..." })
+                        @{
+                            var coLoiGhiChu = ViewData.ModelState["GhiChu"] != null && ViewData.ModelState["GhiChu"].Errors.Count > 0;
+                        }
+                        <div id="canhBaoGhiChu" class="text-danger small fw-semibold mt-1 @(coLoiGhiChu ? "" : "d-none")">
+                            <i class="bi bi-exclamation-triangle-fill me-1"></i>Ghi chú không được vượt quá 500 ký tự!
+                        </div>
                     </div>
                     <button type="submit" class="btn btn-danger px-4 py-2 fw-semibold">Xác nhận đặt hàng</button>
                 </div>
@@ -130,6 +179,39 @@
 
             oTinh.addEventListener("change", capNhat);
             capNhat();
+
+            var oGhiChu = document.getElementById("oGhiChu");
+            var demKyTu = document.getElementById("demGhiChu");
+            var canhBao = document.getElementById("canhBaoGhiChu");
+
+            if (oGhiChu) {
+                function kiemTraGhiChu() {
+                    var doDai = (oGhiChu.value || "").length;
+                    if (demKyTu) {
+                        demKyTu.textContent = doDai + "/500 ký tự";
+                        if (doDai > 500) {
+                            demKyTu.classList.remove("text-muted");
+                            demKyTu.classList.add("text-danger", "fw-bold");
+                        } else {
+                            demKyTu.classList.remove("text-danger", "fw-bold");
+                            demKyTu.classList.add("text-muted");
+                        }
+                    }
+                    if (canhBao) {
+                        canhBao.classList.toggle("d-none", doDai <= 500);
+                    }
+                    if (doDai > 500) {
+                        oGhiChu.classList.add("is-invalid");
+                    } else {
+                        oGhiChu.classList.remove("is-invalid");
+                    }
+                }
+
+                oGhiChu.addEventListener("input", kiemTraGhiChu);
+                oGhiChu.addEventListener("keyup", kiemTraGhiChu);
+                oGhiChu.addEventListener("change", kiemTraGhiChu);
+                kiemTraGhiChu();
+            }
         })();
     </script>
 }

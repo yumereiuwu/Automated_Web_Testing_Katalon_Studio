@@ -38,7 +38,7 @@ namespace A3_MVC_ASP.Controllers
                         OrderInfo = info,
                         IpAddress = ip,
                         BankCode = null,
-                        CreateDate = DateTime.Now
+                        CreateDate = DateTime.UtcNow.AddHours(7)
                     });
                     return Redirect(res.PaymentUrl);
                 }

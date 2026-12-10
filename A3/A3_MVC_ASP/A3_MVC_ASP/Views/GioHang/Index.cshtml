@@ -8,7 +8,12 @@
     <h2 class="fw-bold mb-3" style="color: #9a1830;">Giỏ hàng</h2>
     @if (TempData["Msg"] != null)
     {
-        <div class="alert alert-warning">@TempData["Msg"]</div>
+        var msg = TempData["Msg"].ToString();
+        var laThanhCong = msg.Contains("thành công");
+        <div class="alert @(laThanhCong ? "alert-success" : "alert-warning") alert-dismissible fade show mb-3" role="alert">
+            <i class="bi @(laThanhCong ? "bi-check-circle-fill" : "bi-exclamation-triangle-fill") me-2"></i><strong>@msg</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
     }
     @if (Model == null || !Model.Any())
     {

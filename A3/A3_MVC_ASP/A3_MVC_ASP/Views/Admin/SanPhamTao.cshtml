@@ -35,6 +35,7 @@
                 <input type="file" name="AnhUpload" class="form-control" accept="image/*" />
                 <div class="form-text">Chọn ảnh từ máy. Nếu không chọn sẽ dùng tên file trong ô bên dưới.</div>
                 @Html.TextBoxFor(m => m.HinhAnh, new { @class = "form-control mt-1", placeholder = "Ví dụ: banhtrang.jpg (tuỳ chọn)" })
+                @Html.ValidationMessageFor(m => m.HinhAnh, "", new { @class = "text-danger small" })
             </div>
         </div>
         <div class="mb-3 form-check">@Html.CheckBoxFor(m => m.ConHoatDong, new { @class = "form-check-input" }) <label class="form-check-label">Đang bán</label></div>

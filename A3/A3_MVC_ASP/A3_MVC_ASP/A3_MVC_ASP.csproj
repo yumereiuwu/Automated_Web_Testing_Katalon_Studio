@@ -184,6 +184,7 @@
     <Content Include="Content\site.footer.css" />
     <Content Include="Content\site.contact.css" />
     <Content Include="Content\home.css" />
+    <Content Include="Content\mobile.css" />
     <Content Include="Content\product.css" />
     <Content Include="Content\admin.css" />
     <Content Include="Content\admin.vars.css" />
@@ -243,6 +244,7 @@
     <Content Include="Views\GioHang\Index.cshtml" />
     <Content Include="Views\DonHang\DatHang.cshtml" />
     <Content Include="Views\DonHang\HoanTat.cshtml" />
+    <Content Include="Views\Payment\MomoMock.cshtml" />
     <Content Include="Views\LienHe\Index.cshtml" />
     <Content Include="Views\BaoCao\_ViewStart.cshtml" />
     <Content Include="Views\BaoCao\Index.cshtml" />
