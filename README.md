@@ -737,40 +737,36 @@ DonHang 1───n ThanhToan
 
 ---
 
-## 11. Hướng kiểm thử với Katalon Studio
+## 11. Bộ kiểm thử Katalon Studio
 
-Tổng hợp các chức năng ưu tiên tự động hóa và test case dự kiến (rút từ phần SRS và phi chức năng):
+Phần này ghi nhận bộ kiểm thử theo phạm vi và kết quả mô tả trong báo cáo. Các gói testcase theo thành viên ở cuối bảng liên kết đến README riêng, nơi liệt kê từng mã và hành vi/assertion có trong script.
 
-| Chức năng | Mã | Các kịch bản dự kiến |
-|---|---|---|
-| Đăng nhập | FR10 | Hợp lệ · sai tài khoản · sai mật khẩu · bỏ trống từng trường / cả hai · kiểm tra thông báo lỗi |
-| Tìm kiếm & lọc | FR03 | Từ khóa tồn tại · không tồn tại · rỗng · kết quả lọc |
-| Giỏ hàng | FR05 | Thêm · xem · đổi số lượng · xóa · kiểm tra tổng tiền |
-| Đặt hàng (COD) | FR15–17 | Luồng đầy đủ từ đăng nhập đến kiểm tra đơn; thiếu thông tin nhận hàng |
-| Quản lý sản phẩm (admin) | FR20 | Thêm hợp lệ / thiếu dữ liệu · sửa · cập nhật giá, số lượng, trạng thái |
-| Phân quyền | NFR02 | Truy cập chức năng cần đăng nhập khi chưa đăng nhập · khách hàng vào khu quản trị |
-| Dữ liệu đầu vào | NFR03 | Nhập dữ liệu không hợp lệ vào các biểu mẫu |
+### Quy mô và mức tự động hóa
 
-**Tổ chức test:** Test Case → Test Suite → Test Suite Collection, để chạy hồi quy khi website thay đổi. Mỗi lần chạy cần ghi rõ **trình duyệt và môi trường**, kết quả theo dạng **Passed / Failed**.
+Bộ testcase được thiết kế gồm **147 testcase**: **144 testcase có script trong Katalon** và **3 testcase thực hiện thủ công**. Trong 144 testcase có script, 142 chạy tự động hoàn toàn và 2 bán tự động (`TC_MM_04`, `TC_VNP_03`); hai case bán tự động cần người chạy nhập mã xác nhận tại cổng thanh toán. Ba case thủ công là `TC_AD_TK_01` (xuất tệp Excel), `TC_KH_TK_03` (nhận OTP qua email) và `TC_MM_03` (xác nhận trên ứng dụng MoMo). Các case thủ công không nằm trong `TS_Regression` và `TSC_All`.
 
-> **Trạng thái báo cáo hiện tại:** file Word mới hoàn thành Chương 1 (khảo sát, lập kế hoạch) và Chương 2 (phân tích, thiết kế). Bộ Test Case, kịch bản Katalon và kết quả kiểm thử chưa có trong tài liệu này.
+### Test suite và collection
 
-## Bộ testcase Katalon: TS_Hoang
+| Suite hoặc collection | Số testcase | Phạm vi theo báo cáo |
+|---|---:|---|
+| `TS_Smoke` | 10 | Các luồng cốt lõi, chạy trước hồi quy |
+| `TS_Admin` | 38 | Phân hệ quản trị |
+| `TS_KhachHang` | 85 | Phân hệ khách hàng và tồn kho |
+| `TS_ThanhToan` | 15 | MoMo và VNPay |
+| `TS_BaoMat` | 6 | Bảo mật và responsive |
+| `TS_Regression` | 144 | Toàn bộ testcase tự động và bán tự động |
+| `TS_ChayLai` | 26 | Các testcase được chạy lại sau lần chạy đầu |
+| `TSC_All` | 4 suite | Chạy tuần tự `TS_Admin`, `TS_KhachHang`, `TS_ThanhToan`, `TS_BaoMat`; tổng 144 testcase |
 
-Gói [Katalon/Hoang](Katalon/Hoang/README.md) chứa 49 testcase trong suite hiện tại: đặt hàng/COD và dữ liệu biên; luồng MoMo, VNPay sandbox và callback; tồn kho; kiểm tra IDOR, SQL injection, XSS, CSRF và tràn ngang giao diện. README của gói liệt kê từng mã testcase cùng assertion có trong script. Một số mã chỉ kiểm tra trang không phát sinh Server Error; các trường hợp đó được ghi đúng theo script, không gán thêm chức năng.
+### Phân công testcase theo thành viên
 
-## Bộ testcase Katalon: TS_Dung
+| Thành viên | Mã sinh viên | Phạm vi testcase Katalon | Số Katalon | Case thủ công | GitHub và gói testcase |
+|---|---|---|---:|---|---|
+| **Nguyễn Huy Hoàng** | `237480201013` | Đặt hàng COD (28), MoMo (5), VNPay (9), tồn kho (2), bảo mật (5) | 49 | `TC_MM_03` — xác nhận trên ứng dụng MoMo | [yumereiuwu](https://github.com/yumereiuwu) · [Katalon/Hoang](Katalon/Hoang/README.md) |
+| **Nguyễn Thùy Dung** | `237480201004` | Đăng nhập, đăng ký, tài khoản (19); admin danh mục và liên hệ (5) | 24 | `TC_KH_TK_03` — nhận OTP qua email | [thyudunng](https://github.com/thyudunng) · [Katalon/Dung](Katalon/Dung/README.md) |
+| **Nguyễn Hà Anh** | `237480201001` | Giỏ hàng (19); admin người dùng (4); thống kê (0 testcase Katalon) | 23 | `TC_AD_TK_01` — xuất tệp Excel ở thống kê | [nguyenhaanh-dev](https://github.com/nguyenhaanh-dev) · [Katalon/HaAnh](Katalon/HaAnh/README.md) |
+| **Nguyễn Hồng Hà** | `237480201009` | Admin đơn hàng (10), sản phẩm (13) | 23 | — | [NguyenHongHa22](https://github.com/NguyenHongHa22) · [Katalon/HongHa](Katalon/HongHa/README.md) |
+| **Lê Xuân Mạnh** | `237480201043` | Tìm kiếm (7); khách hàng: sản phẩm, liên hệ, tin tức, giao diện (12); admin phiếu nhập và phân quyền (6) | 25 | — | [LeManhnek](https://github.com/LeManhnek) · [Katalon/Manh](Katalon/Manh/README.md) |
+| **Tổng** |  |  | **144** | **3 testcase thủ công** | **147 testcase được thiết kế** |
 
-Gói [Katalon/Dung](Katalon/Dung/README.md) có 24 testcase: 9 đăng nhập/đăng xuất, 10 đăng ký và tài khoản khách hàng, 5 khu vực admin. README nêu assertion thực tế; một số case hiện chỉ kiểm tra trang mở được, chưa thao tác CRUD.
-
-## Bộ testcase Katalon: TS_HaAnh
-
-Gói [Katalon/HaAnh](Katalon/HaAnh/README.md) có 23 testcase thuộc giỏ hàng và nhóm admin ND. README của gói ghi từng mã và assertion thực tế. GitHub: [nguyenhaanh-dev](https://github.com/nguyenhaanh-dev).
-
-## Bộ testcase Katalon: TS_HongHa
-
-Gói [Katalon/HongHa](Katalon/HongHa/README.md) có 23 testcase quản trị đơn hàng và sản phẩm. README ghi rõ các thao tác/assertion có trong script và những mã chỉ smoke-check. GitHub: [NguyenHongHa22](https://github.com/NguyenHongHa22).
-
-## Bộ testcase Katalon: TS_Manh
-
-Gói [Katalon/Manh](Katalon/Manh/README.md) có 25 testcase tìm kiếm, giao diện khách hàng và kiểm tra quyền admin. README ghi từng mã và assertion thực tế. GitHub: [LeManhnek](https://github.com/LeManhnek).
+Các số lượng trong bảng là số testcase được phân công theo báo cáo: 144 testcase Katalon cộng 3 testcase thủ công. Thống kê và xuất Excel chỉ có testcase thủ công; các README gói mô tả đúng phạm vi kiểm tra và assertion tìm thấy trong từng script.
