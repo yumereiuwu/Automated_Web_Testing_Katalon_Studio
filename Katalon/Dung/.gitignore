@@ -1,0 +1,18 @@
+# Katalon Studio generated/runtime folders
+/Reports/
+/bin/
+/tmp/
+/.settings/
+/.metadata/
+/Libs/
+
+# Logs & compiled files
+*.log
+*.class
+
+# Excel temporary lock files
+~$*.xlsx
+
+# Backup & large archive files
+*_backup.xlsx
+Test Cases.zip

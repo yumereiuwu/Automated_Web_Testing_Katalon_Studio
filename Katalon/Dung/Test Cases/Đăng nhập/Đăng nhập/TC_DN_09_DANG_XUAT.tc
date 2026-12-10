@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Đăng xuất tài khoản khách hàng, xóa session và quay về trang chủ</description>
+   <name>TC_DN_09_DANG_XUAT</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>a1b2c3d4-0909-4a1b-9c2d-000000000009</testCaseGuid>
+</TestCaseEntity>
