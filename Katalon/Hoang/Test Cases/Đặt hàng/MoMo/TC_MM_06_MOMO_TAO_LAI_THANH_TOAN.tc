@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Đơn hàng MoMo chưa thanh toán -> bấm nút Tạo lại thanh toán MoMo trên trang HoanTat</description>
+   <name>TC_MM_06_MOMO_TAO_LAI_THANH_TOAN</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>b1b2c3d4-0006-4a1b-9c2d-111111111106</testCaseGuid>
+</TestCaseEntity>

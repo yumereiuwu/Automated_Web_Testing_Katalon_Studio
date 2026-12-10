@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_BM_02_SQLI_TIM_KIEM</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>35c1e025-8fa1-4788-a315-202887ead8cf</testCaseGuid>
+</TestCaseEntity>

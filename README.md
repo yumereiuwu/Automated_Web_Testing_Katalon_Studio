@@ -754,3 +754,7 @@ Tổng hợp các chức năng ưu tiên tự động hóa và test case dự ki
 **Tổ chức test:** Test Case → Test Suite → Test Suite Collection, để chạy hồi quy khi website thay đổi. Mỗi lần chạy cần ghi rõ **trình duyệt và môi trường**, kết quả theo dạng **Passed / Failed**.
 
 > **Trạng thái báo cáo hiện tại:** file Word mới hoàn thành Chương 1 (khảo sát, lập kế hoạch) và Chương 2 (phân tích, thiết kế). Bộ Test Case, kịch bản Katalon và kết quả kiểm thử chưa có trong tài liệu này.
+
+## Bộ testcase Katalon: TS_Hoang
+
+Thư mục [Katalon/Hoang](Katalon/Hoang/README.md) đóng gói suite TS_Hoang hiện có trong project Katalon, cùng testcase và các tài nguyên được suite tham chiếu. Suite có 49 testcase bật chạy: 28 TC_DH_*, 5 TC_MM_*, 9 TC_VNP_*, 2 TC_TON_* và 5 TC_BM_*. Xem README trong thư mục để biết cấu trúc và cách nhập/mở.

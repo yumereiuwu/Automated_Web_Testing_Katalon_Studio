@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>VNPay Sandbox chọn thẻ NCB thành công (9704198526191432198, OTP 123456)</description>
+   <name>TC_VNP_05_THANH_CONG_NCB</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Hoang Nguyen Huy</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>40aec78f-03ce-41ca-9302-9450e4fe1fcc</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1b2c3d4-0005-4a1b-9c2d-000000000005</testCaseGuid>
+</TestCaseEntity>

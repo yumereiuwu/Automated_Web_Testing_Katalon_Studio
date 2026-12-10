@@ -1,0 +1,9 @@
+field,length,expectedMsg
+DiaChiGiao,255,OK
+DiaChiGiao,256,Địa chỉ giao hàng không được vượt quá 255 ký tự
+GhiChu,500,OK
+GhiChu,501,Ghi chú không được vượt quá 500 ký tự
+TenKhachHang,100,OK
+TenKhachHang,101,Họ tên không được vượt quá 100 ký tự
+SoDienThoai,15,OK
+SoDienThoai,16,Số điện thoại không được vượt quá 15 ký tự
