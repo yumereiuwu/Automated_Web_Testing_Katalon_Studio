@@ -770,3 +770,7 @@ Gói [Katalon/HaAnh](Katalon/HaAnh/README.md) có 23 testcase thuộc giỏ hàn
 ## Bộ testcase Katalon: TS_HongHa
 
 Gói [Katalon/HongHa](Katalon/HongHa/README.md) có 23 testcase quản trị đơn hàng và sản phẩm. README ghi rõ các thao tác/assertion có trong script và những mã chỉ smoke-check. GitHub: [NguyenHongHa22](https://github.com/NguyenHongHa22).
+
+## Bộ testcase Katalon: TS_Manh
+
+Gói [Katalon/Manh](Katalon/Manh/README.md) có 25 testcase tìm kiếm, giao diện khách hàng và kiểm tra quyền admin. README ghi từng mã và assertion thực tế. GitHub: [LeManhnek](https://github.com/LeManhnek).
