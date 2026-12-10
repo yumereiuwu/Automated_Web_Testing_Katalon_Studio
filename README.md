@@ -757,4 +757,4 @@ Tổng hợp các chức năng ưu tiên tự động hóa và test case dự ki
 
 ## Bộ testcase Katalon: TS_Hoang
 
-Thư mục [Katalon/Hoang](Katalon/Hoang/README.md) đóng gói suite TS_Hoang hiện có trong project Katalon, cùng testcase và các tài nguyên được suite tham chiếu. Suite có 49 testcase bật chạy: 28 TC_DH_*, 5 TC_MM_*, 9 TC_VNP_*, 2 TC_TON_* và 5 TC_BM_*. Xem README trong thư mục để biết cấu trúc và cách nhập/mở.
+Gói [Katalon/Hoang](Katalon/Hoang/README.md) chứa 49 testcase trong suite hiện tại: đặt hàng/COD và dữ liệu biên; luồng MoMo, VNPay sandbox và callback; tồn kho; kiểm tra IDOR, SQL injection, XSS, CSRF và tràn ngang giao diện. README của gói liệt kê từng mã testcase cùng assertion có trong script. Một số mã chỉ kiểm tra trang không phát sinh Server Error; các trường hợp đó được ghi đúng theo script, không gán thêm chức năng.
