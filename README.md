@@ -762,3 +762,7 @@ Gói [Katalon/Hoang](Katalon/Hoang/README.md) chứa 49 testcase trong suite hi�
 ## Bộ testcase Katalon: TS_Dung
 
 Gói [Katalon/Dung](Katalon/Dung/README.md) có 24 testcase: 9 đăng nhập/đăng xuất, 10 đăng ký và tài khoản khách hàng, 5 khu vực admin. README nêu assertion thực tế; một số case hiện chỉ kiểm tra trang mở được, chưa thao tác CRUD.
+
+## Bộ testcase Katalon: TS_HaAnh
+
+Gói [Katalon/HaAnh](Katalon/HaAnh/README.md) có 23 testcase thuộc giỏ hàng và nhóm admin ND. README của gói ghi từng mã và assertion thực tế. GitHub: [nguyenhaanh-dev](https://github.com/nguyenhaanh-dev).
